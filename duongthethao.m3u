@@ -1,228 +1,440 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="socolive-326276-626841" tvg-name="27/12 21:00 | ACD Virtus Entella vs Benevento | ASHAHI" tvg-logo="https://sta.vnres.co/file/common/20261224/c20a346f70999c2c263b3328b64739f7.png" group-title="Socolive",27/12 21:00 | ACD Virtus Entella vs Benevento | ASHAHI
+#EXTINF:-1 tvg-id="socolive-326303-617313" tvg-name="28/12 01:00 | FC Felgueiras vs Academica Coimbra | VINFAST" tvg-logo="https://sta.vnres.co/file/common/20261225/df11f167fd6d65f7006380be4ef2eacd.png" group-title="Socolive",28/12 01:00 | FC Felgueiras vs Academica Coimbra | VINFAST
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-626841_lhd.m3u8?auth_key=1798385832-0-0-ba1f1b3d4908851945492798dc913025
+https://pull.niues.live/live/stream-617313_lhd.m3u8?auth_key=1798404432-0-0-0b81f63ef20a97c819dfa2d8e397cca0
 
-#EXTINF:-1 tvg-id="socolive-326276-511367" tvg-name="27/12 21:00 | ACD Virtus Entella vs Benevento | BLV WUKONG" tvg-logo="https://sta.vnres.co/file/common/20261224/c20a346f70999c2c263b3328b64739f7.png" group-title="Socolive",27/12 21:00 | ACD Virtus Entella vs Benevento | BLV WUKONG
+#EXTINF:-1 tvg-id="socolive-326304-631373" tvg-name="28/12 01:00 | Pyramids FC vs Zamalek SC | BLV DỨA" tvg-logo="https://sta.vnres.co/file/common/20261225/b38590201ce5b1a5efea874196c40ec2.png" group-title="Socolive",28/12 01:00 | Pyramids FC vs Zamalek SC | BLV DỨA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niur.live/live/stream-511367_lhd.m3u8?txSecret=8c6296b17f355ec67da36f87fc30023e&txTime=6b3176f8
+https://pull.niues.live/live/stream-631373_lhd.m3u8?auth_key=1798404432-0-0-21a4ebed8c26482159ef02b121a5fa1b
 
-#EXTINF:-1 tvg-id="socolive-326274-632735" tvg-name="27/12 21:00 | Catanzaro vs Empoli | A CHOÉN" tvg-logo="https://sta.vnres.co/file/common/20261224/ee866aeea57312d1ccba30aeec6b2322.png" group-title="Socolive",27/12 21:00 | Catanzaro vs Empoli | A CHOÉN
+#EXTINF:-1 tvg-id="socolive-326304-9912132" tvg-name="28/12 01:00 | Pyramids FC vs Zamalek SC | BLV XO" tvg-logo="https://sta.vnres.co/file/common/20261225/b38590201ce5b1a5efea874196c40ec2.png" group-title="Socolive",28/12 01:00 | Pyramids FC vs Zamalek SC | BLV XO
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-632735_lhd.m3u8?auth_key=1798385832-0-0-db5bf1d60435cebf87e9687a529be979
+https://pull.niur.live/live/stream-9912132_lhd.m3u8?txSecret=bcee2a4580f8c94b6565ae344e77bcc9&txTime=6b31bfa0
 
-#EXTINF:-1 tvg-id="socolive-326274-9912132" tvg-name="27/12 21:00 | Catanzaro vs Empoli | BLV XO" tvg-logo="https://sta.vnres.co/file/common/20261224/ee866aeea57312d1ccba30aeec6b2322.png" group-title="Socolive",27/12 21:00 | Catanzaro vs Empoli | BLV XO
+#EXTINF:-1 tvg-id="socolive-326305-602019" tvg-name="28/12 01:15 | KV Mechelen vs Zulte-Waregem | BLV RYO" tvg-logo="https://sta.vnres.co/file/common/20261225/2ca40ec9140b71464939f82f9793d923.png" group-title="Socolive",28/12 01:15 | KV Mechelen vs Zulte-Waregem | BLV RYO
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niur.live/live/stream-9912132_lhd.m3u8?txSecret=f1b4606ee583a62929ecfde819630817&txTime=6b3176f2
+https://pull.niur.live/live/stream-602019_lhd.m3u8?txSecret=1f83d9413629d1353ed00e8fd56c6486&txTime=6b31bfa0
 
-#EXTINF:-1 tvg-id="socolive-326273-9912146" tvg-name="27/12 21:00 | Coventry City vs Chelsea | BLV CUỘI" tvg-logo="https://sta.vnres.co/file/common/20261224/cb4e9f42660299089f164bee7c962f35.png" group-title="Socolive",27/12 21:00 | Coventry City vs Chelsea | BLV CUỘI
+#EXTINF:-1 tvg-id="socolive-326305-511367" tvg-name="28/12 01:15 | KV Mechelen vs Zulte-Waregem | BLV WUKONG" tvg-logo="https://sta.vnres.co/file/common/20261225/2ca40ec9140b71464939f82f9793d923.png" group-title="Socolive",28/12 01:15 | KV Mechelen vs Zulte-Waregem | BLV WUKONG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-9912146_lhd.m3u8?auth_key=1798385832-0-0-3261b8f7e3097356abcfb529310e29c6
+https://pull.niur.live/live/stream-511367_lhd.m3u8?txSecret=bb0bdfbf0442ca98e2a4c9dc52359273&txTime=6b31bfa0
 
-#EXTINF:-1 tvg-id="socolive-326273-9912091" tvg-name="27/12 21:00 | Coventry City vs Chelsea | BLV Củ Cải" tvg-logo="https://sta.vnres.co/file/common/20261224/cb4e9f42660299089f164bee7c962f35.png" group-title="Socolive",27/12 21:00 | Coventry City vs Chelsea | BLV Củ Cải
+#EXTINF:-1 tvg-id="socolive-326305-620504" tvg-name="28/12 01:15 | KV Mechelen vs Zulte-Waregem | BOSS" tvg-logo="https://sta.vnres.co/file/common/20261225/2ca40ec9140b71464939f82f9793d923.png" group-title="Socolive",28/12 01:15 | KV Mechelen vs Zulte-Waregem | BOSS
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-9912091_lhd.m3u8?auth_key=1798385832-0-0-ecdcb19da9ddbd293ee9b6b947b5ea3d
+https://pull.niues.live/live/stream-620504_lhd.m3u8?auth_key=1798404432-0-0-b502e3f3d708ab9bcaf538efb0a73a84
 
-#EXTINF:-1 tvg-id="socolive-326273-622241" tvg-name="27/12 21:00 | Coventry City vs Chelsea | BLV HEHE" tvg-logo="https://sta.vnres.co/file/common/20261224/cb4e9f42660299089f164bee7c962f35.png" group-title="Socolive",27/12 21:00 | Coventry City vs Chelsea | BLV HEHE
+#EXTINF:-1 tvg-id="socolive-326305-621840" tvg-name="28/12 01:15 | KV Mechelen vs Zulte-Waregem | MP3" tvg-logo="https://sta.vnres.co/file/common/20261225/2ca40ec9140b71464939f82f9793d923.png" group-title="Socolive",28/12 01:15 | KV Mechelen vs Zulte-Waregem | MP3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-622241_lhd.m3u8?auth_key=1798385832-0-0-469bcd74578c9c6a748b15677a78dd92
+https://pull.niues.live/live/stream-621840_lhd.m3u8?auth_key=1798404432-0-0-5ba3721f923dda1d804c23ab592efb0b
 
-#EXTINF:-1 tvg-id="socolive-326273-9912127" tvg-name="27/12 21:00 | Coventry City vs Chelsea | BLV PIRLO" tvg-logo="https://sta.vnres.co/file/common/20261224/cb4e9f42660299089f164bee7c962f35.png" group-title="Socolive",27/12 21:00 | Coventry City vs Chelsea | BLV PIRLO
+#EXTINF:-1 tvg-id="socolive-326306-9912114" tvg-name="28/12 01:30 | Sampdoria vs Hellas Verona | BLV VOI" tvg-logo="https://sta.vnres.co/file/common/20261225/b5e6a02efcf5a5187e333a79fcaa7392.png" group-title="Socolive",28/12 01:30 | Sampdoria vs Hellas Verona | BLV VOI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niur.live/live/stream-9912127_lhd.m3u8?txSecret=6fc37a955aed9c6cbf77874d08648e4d&txTime=6b3176f8
+https://pull.niues.live/live/stream-9912114_lhd.m3u8?auth_key=1798404432-0-0-546788600cb8ee96cbe4a53a06c423d1
 
-#EXTINF:-1 tvg-id="socolive-326273-9912041" tvg-name="27/12 21:00 | Coventry City vs Chelsea | BLV TAP" tvg-logo="https://sta.vnres.co/file/common/20261224/cb4e9f42660299089f164bee7c962f35.png" group-title="Socolive",27/12 21:00 | Coventry City vs Chelsea | BLV TAP
+#EXTINF:-1 tvg-id="socolive-326306-632877" tvg-name="28/12 01:30 | Sampdoria vs Hellas Verona | CANDY" tvg-logo="https://sta.vnres.co/file/common/20261225/b5e6a02efcf5a5187e333a79fcaa7392.png" group-title="Socolive",28/12 01:30 | Sampdoria vs Hellas Verona | CANDY
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-9912041_lhd.m3u8?auth_key=1798385832-0-0-7c5cfe4a6a422093c7f8687543e2c9ae
+https://pull.niues.live/live/stream-632877_lhd.m3u8?auth_key=1798404432-0-0-9aec15b86ee38fdbfb548567cae57092
 
-#EXTINF:-1 tvg-id="socolive-326273-9912110" tvg-name="27/12 21:00 | Coventry City vs Chelsea | BLV ĐỐM" tvg-logo="https://sta.vnres.co/file/common/20261224/cb4e9f42660299089f164bee7c962f35.png" group-title="Socolive",27/12 21:00 | Coventry City vs Chelsea | BLV ĐỐM
+#EXTINF:-1 tvg-id="socolive-326307-9912142" tvg-name="28/12 02:00 | Crystal Palace vs Arsenal | A BỆU" tvg-logo="https://sta.vnres.co/file/common/20261225/a5d488b84b6cd7c3e06395993a6e6d01.png" group-title="Socolive",28/12 02:00 | Crystal Palace vs Arsenal | A BỆU
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niur.live/live/stream-9912110_lhd.m3u8?txSecret=1f3957a39157b62b89c8ed7b8e792239&txTime=6b3176f8
+https://pull.niues.live/live/stream-9912142_lhd.m3u8?auth_key=1798404432-0-0-3ef20d1b709e0a41eb63db0f4ac8314b
 
-#EXTINF:-1 tvg-id="socolive-326273-622240" tvg-name="27/12 21:00 | Coventry City vs Chelsea | CURRY" tvg-logo="https://sta.vnres.co/file/common/20261224/cb4e9f42660299089f164bee7c962f35.png" group-title="Socolive",27/12 21:00 | Coventry City vs Chelsea | CURRY
+#EXTINF:-1 tvg-id="socolive-326307-532081" tvg-name="28/12 02:00 | Crystal Palace vs Arsenal | BLV ALEX" tvg-logo="https://sta.vnres.co/file/common/20261225/a5d488b84b6cd7c3e06395993a6e6d01.png" group-title="Socolive",28/12 02:00 | Crystal Palace vs Arsenal | BLV ALEX
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niur.live/live/stream-622240_lhd.m3u8?txSecret=548f3ef771a0f34b65fb394d571663a2&txTime=6b3176f8
+https://pull.niues.live/live/stream-532081_lhd.m3u8?auth_key=1798404432-0-0-7873cc897648540a2ead7034eb54b7c9
 
-#EXTINF:-1 tvg-id="socolive-326273-9912122" tvg-name="27/12 21:00 | Coventry City vs Chelsea | RICKHANTER" tvg-logo="https://sta.vnres.co/file/common/20261224/cb4e9f42660299089f164bee7c962f35.png" group-title="Socolive",27/12 21:00 | Coventry City vs Chelsea | RICKHANTER
+#EXTINF:-1 tvg-id="socolive-326307-459401" tvg-name="28/12 02:00 | Crystal Palace vs Arsenal | BLV BÉO" tvg-logo="https://sta.vnres.co/file/common/20261225/a5d488b84b6cd7c3e06395993a6e6d01.png" group-title="Socolive",28/12 02:00 | Crystal Palace vs Arsenal | BLV BÉO
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-9912122_lhd.m3u8?auth_key=1798385832-0-0-708c51d36653c051f6c127ada56f2c4b
+https://pull.niur.live/live/stream-459401_lhd.m3u8?txSecret=47d0840fd3a1a41f6ad02baf1de1bca4&txTime=6b31bfa0
 
-#EXTINF:-1 tvg-id="socolive-326273-9912140" tvg-name="27/12 21:00 | Coventry City vs Chelsea | SAO LA" tvg-logo="https://sta.vnres.co/file/common/20261224/cb4e9f42660299089f164bee7c962f35.png" group-title="Socolive",27/12 21:00 | Coventry City vs Chelsea | SAO LA
+#EXTINF:-1 tvg-id="socolive-326307-9912146" tvg-name="28/12 02:00 | Crystal Palace vs Arsenal | BLV CUỘI" tvg-logo="https://sta.vnres.co/file/common/20261225/a5d488b84b6cd7c3e06395993a6e6d01.png" group-title="Socolive",28/12 02:00 | Crystal Palace vs Arsenal | BLV CUỘI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niur.live/live/stream-9912140_lhd.m3u8?txSecret=87a34b2c01fa1add0bf5afffb7b662cc&txTime=6b3176f8
+https://pull.niues.live/live/stream-9912146_lhd.m3u8?auth_key=1798404432-0-0-4af199ba14fdfc91fff4b389c58061f8
 
-#EXTINF:-1 tvg-id="socolive-326273-9912116" tvg-name="27/12 21:00 | Coventry City vs Chelsea | THẠCH TÚ" tvg-logo="https://sta.vnres.co/file/common/20261224/cb4e9f42660299089f164bee7c962f35.png" group-title="Socolive",27/12 21:00 | Coventry City vs Chelsea | THẠCH TÚ
+#EXTINF:-1 tvg-id="socolive-326307-9912136" tvg-name="28/12 02:00 | Crystal Palace vs Arsenal | BLV LONG" tvg-logo="https://sta.vnres.co/file/common/20261225/a5d488b84b6cd7c3e06395993a6e6d01.png" group-title="Socolive",28/12 02:00 | Crystal Palace vs Arsenal | BLV LONG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niur.live/live/stream-9912116_lhd.m3u8?txSecret=e64dd6e65fd24272296d5f267d3d3608&txTime=6b3176f8
+https://pull.niur.live/live/stream-9912136_lhd.m3u8?txSecret=3520a584c340316f6f8c018c7d8644c1&txTime=6b31bfa0
 
-#EXTINF:-1 tvg-id="socolive-326273-9912144" tvg-name="27/12 21:00 | Coventry City vs Chelsea | TẠ BIÊN GIỚI" tvg-logo="https://sta.vnres.co/file/common/20261224/cb4e9f42660299089f164bee7c962f35.png" group-title="Socolive",27/12 21:00 | Coventry City vs Chelsea | TẠ BIÊN GIỚI
+#EXTINF:-1 tvg-id="socolive-326307-9912141" tvg-name="28/12 02:00 | Crystal Palace vs Arsenal | BLV MESSI" tvg-logo="https://sta.vnres.co/file/common/20261225/a5d488b84b6cd7c3e06395993a6e6d01.png" group-title="Socolive",28/12 02:00 | Crystal Palace vs Arsenal | BLV MESSI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1798385832-0-0-12e5d88480c54c9e615c4eb805d95773
+https://pull.niues.live/live/stream-9912141_lhd.m3u8?auth_key=1798404432-0-0-b93e37921041e98eb8d2e56012a2f776
 
-#EXTINF:-1 tvg-id="socolive-326273-9912145" tvg-name="27/12 21:00 | Coventry City vs Chelsea | ĐAN HÓI" tvg-logo="https://sta.vnres.co/file/common/20261224/cb4e9f42660299089f164bee7c962f35.png" group-title="Socolive",27/12 21:00 | Coventry City vs Chelsea | ĐAN HÓI
+#EXTINF:-1 tvg-id="socolive-326307-387694" tvg-name="28/12 02:00 | Crystal Palace vs Arsenal | CR Bưởi" tvg-logo="https://sta.vnres.co/file/common/20261225/a5d488b84b6cd7c3e06395993a6e6d01.png" group-title="Socolive",28/12 02:00 | Crystal Palace vs Arsenal | CR Bưởi
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-9912145_lhd.m3u8?auth_key=1798385832-0-0-8910be0faeec08759083644235c8fd86
+https://pull.niues.live/live/stream-387694_lhd.m3u8?auth_key=1798404432-0-0-be5e96d2e0701aaea6583827efb7340a
 
-#EXTINF:-1 tvg-id="socolive-326275-406865" tvg-name="27/12 21:00 | Cremonese vs Ascoli | BLV ANH TÀI" tvg-logo="https://sta.vnres.co/file/common/20261224/8135e79e01669d0ab6825aaeaf0780f2.png" group-title="Socolive",27/12 21:00 | Cremonese vs Ascoli | BLV ANH TÀI
+#EXTINF:-1 tvg-id="socolive-326307-622240" tvg-name="28/12 02:00 | Crystal Palace vs Arsenal | CURRY" tvg-logo="https://sta.vnres.co/file/common/20261225/a5d488b84b6cd7c3e06395993a6e6d01.png" group-title="Socolive",28/12 02:00 | Crystal Palace vs Arsenal | CURRY
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niur.live/live/stream-406865_lhd.m3u8?txSecret=29365e33335e587e48de80a6e9b69ce0&txTime=6b3176f8
+https://pull.niur.live/live/stream-622240_lhd.m3u8?txSecret=780f171f7eb21aa1014979caab4420ad&txTime=6b31bfa0
 
-#EXTINF:-1 tvg-id="socolive-326275-630172" tvg-name="27/12 21:00 | Cremonese vs Ascoli | MEOMEO" tvg-logo="https://sta.vnres.co/file/common/20261224/8135e79e01669d0ab6825aaeaf0780f2.png" group-title="Socolive",27/12 21:00 | Cremonese vs Ascoli | MEOMEO
+#EXTINF:-1 tvg-id="socolive-326307-623743" tvg-name="28/12 02:00 | Crystal Palace vs Arsenal | KINH VÂN" tvg-logo="https://sta.vnres.co/file/common/20261225/a5d488b84b6cd7c3e06395993a6e6d01.png" group-title="Socolive",28/12 02:00 | Crystal Palace vs Arsenal | KINH VÂN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-630172_lhd.m3u8?auth_key=1798385832-0-0-02ad9fa5aaa23619b1f0535ce17dc8dc
+https://pull.niues.live/live/stream-623743_lhd.m3u8?auth_key=1798404432-0-0-f178f2e49e73ead703ffb61dab671da2
 
-#EXTINF:-1 tvg-id="socolive-326278-631377" tvg-name="27/12 22:00 | Enppi vs Bank El Ahly | LAVIE" tvg-logo="https://sta.vnres.co/file/common/20261224/7106f3daeef90b6eabbac35d0956d5ca.png" group-title="Socolive",27/12 22:00 | Enppi vs Bank El Ahly | LAVIE
+#EXTINF:-1 tvg-id="socolive-326307-9912133" tvg-name="28/12 02:00 | Crystal Palace vs Arsenal | LOKA" tvg-logo="https://sta.vnres.co/file/common/20261225/a5d488b84b6cd7c3e06395993a6e6d01.png" group-title="Socolive",28/12 02:00 | Crystal Palace vs Arsenal | LOKA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niur.live/live/stream-631377_lhd.m3u8?txSecret=eb41c3c139ac478b0bcd15a3fb49e8d7&txTime=6b3176f8
+https://pull.niues.live/live/stream-9912133_lhd.m3u8?auth_key=1798404432-0-0-f8dd69096c8f0626367dea22641a3b2d
 
-#EXTINF:-1 tvg-id="socolive-326278-607552" tvg-name="27/12 22:00 | Enppi vs Bank El Ahly | ĐỖ TÚ TÀI" tvg-logo="https://sta.vnres.co/file/common/20261224/7106f3daeef90b6eabbac35d0956d5ca.png" group-title="Socolive",27/12 22:00 | Enppi vs Bank El Ahly | ĐỖ TÚ TÀI
+#EXTINF:-1 tvg-id="socolive-326307-527384" tvg-name="28/12 02:00 | Crystal Palace vs Arsenal | LÃO LÂM" tvg-logo="https://sta.vnres.co/file/common/20261225/a5d488b84b6cd7c3e06395993a6e6d01.png" group-title="Socolive",28/12 02:00 | Crystal Palace vs Arsenal | LÃO LÂM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-607552_lhd.m3u8?auth_key=1798385832-0-0-4463d97d284834779ce5f676746140ca
+https://pull.niues.live/live/stream-527384_lhd.m3u8?auth_key=1798404432-0-0-2437caafaa587775160543be9afdc3d7
 
-#EXTINF:-1 tvg-id="socolive-326295-9912112" tvg-name="27/12 22:00 | Olimpia Milano vs Maxima Roma | BLV HENRY" tvg-logo="https://sta.vnres.co/file/common/20261225/a3873a12086aa62c6cbc6d378c5853d2.png" group-title="Socolive",27/12 22:00 | Olimpia Milano vs Maxima Roma | BLV HENRY
+#EXTINF:-1 tvg-id="socolive-326307-9912143" tvg-name="28/12 02:00 | Crystal Palace vs Arsenal | NGƯỜI CÁ" tvg-logo="https://sta.vnres.co/file/common/20261225/a5d488b84b6cd7c3e06395993a6e6d01.png" group-title="Socolive",28/12 02:00 | Crystal Palace vs Arsenal | NGƯỜI CÁ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798385832-0-0-e302716e969434b017a1fa1b785fb997
+https://pull.niues.live/live/stream-9912143_lhd.m3u8?auth_key=1798404432-0-0-44fdfe88e2f6e3c7dc81629fc1adfd3e
 
-#EXTINF:-1 tvg-id="socolive-326295-558264" tvg-name="27/12 22:00 | Olimpia Milano vs Maxima Roma | HUNTER" tvg-logo="https://sta.vnres.co/file/common/20261225/a3873a12086aa62c6cbc6d378c5853d2.png" group-title="Socolive",27/12 22:00 | Olimpia Milano vs Maxima Roma | HUNTER
+#EXTINF:-1 tvg-id="socolive-326308-9912130" tvg-name="28/12 03:30 | SC Farense vs Portimonense SC | BLV A TÚ" tvg-logo="https://sta.vnres.co/file/common/20261225/ef0403cbd5fd1346b2a1c58c4ec906f2.png" group-title="Socolive",28/12 03:30 | SC Farense vs Portimonense SC | BLV A TÚ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1798385832-0-0-4015a102f1033fcb7acecf94fcf4fb6a
+https://pull.niues.live/live/stream-9912130_lhd.m3u8?auth_key=1798404432-0-0-e5f57771b211ed45616c10994daa7b4c
 
-#EXTINF:-1 tvg-id="socolive-326277-536185" tvg-name="27/12 22:00 | Racing Genk vs KVSK Lommel | BLV A WIN" tvg-logo="https://sta.vnres.co/file/common/20261224/29a3076b3e426c0bf38c894c6b98f5bd.png" group-title="Socolive",27/12 22:00 | Racing Genk vs KVSK Lommel | BLV A WIN
+#EXTINF:-1 tvg-id="socolive-326308-406865" tvg-name="28/12 03:30 | SC Farense vs Portimonense SC | BLV ANH TÀI" tvg-logo="https://sta.vnres.co/file/common/20261225/ef0403cbd5fd1346b2a1c58c4ec906f2.png" group-title="Socolive",28/12 03:30 | SC Farense vs Portimonense SC | BLV ANH TÀI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-536185_lhd.m3u8?auth_key=1798385832-0-0-52c518ea692f85c5578c61d2494f3041
+https://pull.niur.live/live/stream-406865_lhd.m3u8?txSecret=b7ca0f603f58cb8b7a50e5f7bb8c5a8e&txTime=6b3188f5
 
-#EXTINF:-1 tvg-id="socolive-326277-632627" tvg-name="27/12 22:00 | Racing Genk vs KVSK Lommel | BLV DOGI" tvg-logo="https://sta.vnres.co/file/common/20261224/29a3076b3e426c0bf38c894c6b98f5bd.png" group-title="Socolive",27/12 22:00 | Racing Genk vs KVSK Lommel | BLV DOGI
+#EXTINF:-1 tvg-id="socolive-326308-633416" tvg-name="28/12 03:30 | SC Farense vs Portimonense SC | NHỊ CA" tvg-logo="https://sta.vnres.co/file/common/20261225/ef0403cbd5fd1346b2a1c58c4ec906f2.png" group-title="Socolive",28/12 03:30 | SC Farense vs Portimonense SC | NHỊ CA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niur.live/live/stream-632627_lhd.m3u8?txSecret=cd4b28106f20f4189cca5cbfb4590763&txTime=6b3176f8
+https://pull.niues.live/live/stream-633416_lhd.m3u8?auth_key=1798404432-0-0-474fe300a21990714e644c18f0b48437
 
-#EXTINF:-1 tvg-id="socolive-326277-632877" tvg-name="27/12 22:00 | Racing Genk vs KVSK Lommel | CANDY" tvg-logo="https://sta.vnres.co/file/common/20261224/29a3076b3e426c0bf38c894c6b98f5bd.png" group-title="Socolive",27/12 22:00 | Racing Genk vs KVSK Lommel | CANDY
+#EXTINF:-1 tvg-id="socolive-326308-607552" tvg-name="28/12 03:30 | SC Farense vs Portimonense SC | ĐỖ TÚ TÀI" tvg-logo="https://sta.vnres.co/file/common/20261225/ef0403cbd5fd1346b2a1c58c4ec906f2.png" group-title="Socolive",28/12 03:30 | SC Farense vs Portimonense SC | ĐỖ TÚ TÀI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-632877_lhd.m3u8?auth_key=1798385832-0-0-284003e8bb514a2a0ebf2c0632c26d84
+https://pull.niues.live/live/stream-607552_lhd.m3u8?auth_key=1798394933-0-0-18f8ee2716ed003a95da77a6f38cc528
 
-#EXTINF:-1 tvg-id="socolive-326277-617313" tvg-name="27/12 22:00 | Racing Genk vs KVSK Lommel | VINFAST" tvg-logo="https://sta.vnres.co/file/common/20261224/29a3076b3e426c0bf38c894c6b98f5bd.png" group-title="Socolive",27/12 22:00 | Racing Genk vs KVSK Lommel | VINFAST
+#EXTINF:-1 tvg-id="socolive-326323-9912099" tvg-name="28/12 06:00 | Cleveland Cavaliers vs Washington Wizards | ZERO" tvg-logo="https://sta.vnres.co/file/common/20261226/ba34408b1562d054e98491342feecc48.png" group-title="Socolive",28/12 06:00 | Cleveland Cavaliers vs Washington Wizards | ZERO
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-617313_lhd.m3u8?auth_key=1798385832-0-0-6596ac8b2a926148e368033e5318b829
+https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798395447-0-0-e46a469eabcb2679d761c9e5aec27ba0
 
-#EXTINF:-1 tvg-id="socolive-326296-9912115" tvg-name="27/12 22:30 | Leyma Coruna vs Unicaja | CHAN SENA" tvg-logo="https://sta.vnres.co/file/common/20261225/21fb5acc61e30bf378784b4f7935fb40.png" group-title="Socolive",27/12 22:30 | Leyma Coruna vs Unicaja | CHAN SENA
+#EXTINF:-1 tvg-id="socolive-326324-9912112" tvg-name="28/12 06:00 | Miami Heat vs Charlotte Hornets | BLV HENRY" tvg-logo="https://sta.vnres.co/file/common/20261226/5497739533fe7e955488c42d580d4e85.png" group-title="Socolive",28/12 06:00 | Miami Heat vs Charlotte Hornets | BLV HENRY
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1798381999-0-0-2e4ea8438cd3294f7e34dabc127c41a2
+https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798394624-0-0-a0b239994efa8c3128bf87c2e8460e0b
 
-#EXTINF:-1 tvg-id="socolive-326296-9912099" tvg-name="27/12 22:30 | Leyma Coruna vs Unicaja | ZERO" tvg-logo="https://sta.vnres.co/file/common/20261225/21fb5acc61e30bf378784b4f7935fb40.png" group-title="Socolive",27/12 22:30 | Leyma Coruna vs Unicaja | ZERO
+#EXTINF:-1 tvg-id="socolive-326325-356042" tvg-name="28/12 07:00 | Detroit Pistons vs Portland Trail Blazers | A CHÈ" tvg-logo="https://sta.vnres.co/file/common/20261226/af6cc71c7658b72c3e6838ba353fd578.png" group-title="Socolive",28/12 07:00 | Detroit Pistons vs Portland Trail Blazers | A CHÈ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798384608-0-0-dff80a620ede2155bbd995223487ff5d
+https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798367533-0-0-d10fa782e7f9c10a301bc76fc8e380ba
 
-#EXTINF:-1 tvg-id="socolive-326279-991140" tvg-name="27/12 22:30 | Santa Clara vs CF Estrela Amadora SAD | 5 LỬA" tvg-logo="https://sta.vnres.co/file/common/20261224/211e2e2932b363978cd7cc0f3fd9be3a.png" group-title="Socolive",27/12 22:30 | Santa Clara vs CF Estrela Amadora SAD | 5 LỬA
+#EXTINF:-1 tvg-id="socolive-326325-558264" tvg-name="28/12 07:00 | Detroit Pistons vs Portland Trail Blazers | HUNTER" tvg-logo="https://sta.vnres.co/file/common/20261226/af6cc71c7658b72c3e6838ba353fd578.png" group-title="Socolive",28/12 07:00 | Detroit Pistons vs Portland Trail Blazers | HUNTER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-991140_lhd.m3u8?auth_key=1798300756-0-0-8573e42a47e763f10e1d25977e758c0b
+https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1798394695-0-0-d41218042c8b6a9dc529246dad55a8e8
 
-#EXTINF:-1 tvg-id="socolive-326279-631373" tvg-name="27/12 22:30 | Santa Clara vs CF Estrela Amadora SAD | BLV DỨA" tvg-logo="https://sta.vnres.co/file/common/20261224/211e2e2932b363978cd7cc0f3fd9be3a.png" group-title="Socolive",27/12 22:30 | Santa Clara vs CF Estrela Amadora SAD | BLV DỨA
+#EXTINF:-1 tvg-id="socolive-326326-9912106" tvg-name="28/12 07:00 | San Antonio Spurs vs Atlanta Hawks | BRIAN" tvg-logo="https://sta.vnres.co/file/common/20261226/a7de40cd3839631e0457e7ee319cd527.png" group-title="Socolive",28/12 07:00 | San Antonio Spurs vs Atlanta Hawks | BRIAN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-631373_lhd.m3u8?auth_key=1798383355-0-0-69806dffbe0a5458fbb9644833e73dd3
+https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1798381958-0-0-4f344010be81f9d4129cfdca8202ac9d
 
-#EXTINF:-1 tvg-id="socolive-326279-9912114" tvg-name="27/12 22:30 | Santa Clara vs CF Estrela Amadora SAD | BLV VOI" tvg-logo="https://sta.vnres.co/file/common/20261224/211e2e2932b363978cd7cc0f3fd9be3a.png" group-title="Socolive",27/12 22:30 | Santa Clara vs CF Estrela Amadora SAD | BLV VOI
+#EXTINF:-1 tvg-id="socolive-326326-9912115" tvg-name="28/12 07:00 | San Antonio Spurs vs Atlanta Hawks | CHAN SENA" tvg-logo="https://sta.vnres.co/file/common/20261226/a7de40cd3839631e0457e7ee319cd527.png" group-title="Socolive",28/12 07:00 | San Antonio Spurs vs Atlanta Hawks | CHAN SENA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-9912114_lhd.m3u8?auth_key=1798383557-0-0-e46bf5612578819ad67e97c4606d6fbd
+https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1798395584-0-0-98d89c44ee2967f5c3111ea551cb6a32
 
-#EXTINF:-1 tvg-id="socolive-326279-621840" tvg-name="27/12 22:30 | Santa Clara vs CF Estrela Amadora SAD | MP3" tvg-logo="https://sta.vnres.co/file/common/20261224/211e2e2932b363978cd7cc0f3fd9be3a.png" group-title="Socolive",27/12 22:30 | Santa Clara vs CF Estrela Amadora SAD | MP3
+#EXTINF:-1 tvg-id="socolive-326327-9912112" tvg-name="28/12 08:00 | Denver Nuggets vs Indiana Pacers | BLV HENRY" tvg-logo="https://sta.vnres.co/file/common/20261226/a56a04223eed954202bc9dfa4ebf0bf5.png" group-title="Socolive",28/12 08:00 | Denver Nuggets vs Indiana Pacers | BLV HENRY
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-621840_lhd.m3u8?auth_key=1798385233-0-0-089b5a00d904c991feafb538fb4227ef
+https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798394624-0-0-a0b239994efa8c3128bf87c2e8460e0b
 
-#EXTINF:-1 tvg-id="socolive-322842-532081" tvg-name="27/12 23:00 | Al Nassr vs Al-Wasl SC | BLV ALEX" tvg-logo="https://sta.vnres.co/file/common/20261024/5cd5b0fc106654141be150a5b309884c.png" group-title="Socolive",27/12 23:00 | Al Nassr vs Al-Wasl SC | BLV ALEX
+#EXTINF:-1 tvg-id="socolive-326328-9912099" tvg-name="28/12 08:30 | Golden State Warriors vs Minnesota Timberwolves | ZERO" tvg-logo="https://sta.vnres.co/file/common/20261226/cf96c4808249935d19c11065234bdfa8.png" group-title="Socolive",28/12 08:30 | Golden State Warriors vs Minnesota Timberwolves | ZERO
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-532081_lhd.m3u8?auth_key=1798385180-0-0-a127e7f29356142ed52b17dd7c18129f
+https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798395447-0-0-e46a469eabcb2679d761c9e5aec27ba0
 
-#EXTINF:-1 tvg-id="socolive-322842-327159" tvg-name="27/12 23:00 | Al Nassr vs Al-Wasl SC | BLV COCA" tvg-logo="https://sta.vnres.co/file/common/20261024/5cd5b0fc106654141be150a5b309884c.png" group-title="Socolive",27/12 23:00 | Al Nassr vs Al-Wasl SC | BLV COCA
+#EXTINF:-1 tvg-id="socolive-326329-356042" tvg-name="28/12 09:00 | Los Angeles Clippers vs Philadelphia 76ers | A CHÈ" tvg-logo="https://sta.vnres.co/file/common/20261226/fb9d9c8387cdcd3e18db6b2652ab3807.png" group-title="Socolive",28/12 09:00 | Los Angeles Clippers vs Philadelphia 76ers | A CHÈ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-327159_lhd.m3u8?auth_key=1798362024-0-0-69e265919f390af5c60a982124e715a2
+https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798367533-0-0-d10fa782e7f9c10a301bc76fc8e380ba
 
-#EXTINF:-1 tvg-id="socolive-322842-387694" tvg-name="27/12 23:00 | Al Nassr vs Al-Wasl SC | CR Bưởi" tvg-logo="https://sta.vnres.co/file/common/20261024/5cd5b0fc106654141be150a5b309884c.png" group-title="Socolive",27/12 23:00 | Al Nassr vs Al-Wasl SC | CR Bưởi
+#EXTINF:-1 tvg-id="socolive-326329-558264" tvg-name="28/12 09:00 | Los Angeles Clippers vs Philadelphia 76ers | HUNTER" tvg-logo="https://sta.vnres.co/file/common/20261226/fb9d9c8387cdcd3e18db6b2652ab3807.png" group-title="Socolive",28/12 09:00 | Los Angeles Clippers vs Philadelphia 76ers | HUNTER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-387694_lhd.m3u8?auth_key=1798326757-0-0-f45552e503f7a8490c5c1b619832ea54
+https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1798394695-0-0-d41218042c8b6a9dc529246dad55a8e8
 
-#EXTINF:-1 tvg-id="socolive-322842-623743" tvg-name="27/12 23:00 | Al Nassr vs Al-Wasl SC | KINH VÂN" tvg-logo="https://sta.vnres.co/file/common/20261024/5cd5b0fc106654141be150a5b309884c.png" group-title="Socolive",27/12 23:00 | Al Nassr vs Al-Wasl SC | KINH VÂN
+#EXTINF:-1 tvg-id="socolive-326330-9912106" tvg-name="28/12 09:00 | Los Angeles Lakers vs Memphis Grizzlies | BRIAN" tvg-logo="https://sta.vnres.co/file/common/20261226/b1e6c14bb27ef7db86461740661351f3.png" group-title="Socolive",28/12 09:00 | Los Angeles Lakers vs Memphis Grizzlies | BRIAN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-623743_lhd.m3u8?auth_key=1798379802-0-0-67dfae3fe73f1d02fa4e7f570ed0e086
+https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1798381958-0-0-4f344010be81f9d4129cfdca8202ac9d
 
-#EXTINF:-1 tvg-id="socolive-322842-527384" tvg-name="27/12 23:00 | Al Nassr vs Al-Wasl SC | LÃO LÂM" tvg-logo="https://sta.vnres.co/file/common/20261024/5cd5b0fc106654141be150a5b309884c.png" group-title="Socolive",27/12 23:00 | Al Nassr vs Al-Wasl SC | LÃO LÂM
+#EXTINF:-1 tvg-id="socolive-326330-9912115" tvg-name="28/12 09:00 | Los Angeles Lakers vs Memphis Grizzlies | CHAN SENA" tvg-logo="https://sta.vnres.co/file/common/20261226/b1e6c14bb27ef7db86461740661351f3.png" group-title="Socolive",28/12 09:00 | Los Angeles Lakers vs Memphis Grizzlies | CHAN SENA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-527384_lhd.m3u8?auth_key=1798381646-0-0-259b157080f9bd842ac42817093980c6
+https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1798395584-0-0-98d89c44ee2967f5c3111ea551cb6a32
 
-#EXTINF:-1 tvg-id="socolive-322842-9912143" tvg-name="27/12 23:00 | Al Nassr vs Al-Wasl SC | NGƯỜI CÁ" tvg-logo="https://sta.vnres.co/file/common/20261024/5cd5b0fc106654141be150a5b309884c.png" group-title="Socolive",27/12 23:00 | Al Nassr vs Al-Wasl SC | NGƯỜI CÁ
+#EXTINF:-1 tvg-id="socolive-326309-9912091" tvg-name="28/12 13:00 | WS Wanderers Women vs Canberra United Women | BLV Củ Cải" tvg-logo="https://sta.vnres.co/file/common/20261225/d92b6ec225ec1e16aaae3e666421f303.png" group-title="Socolive",28/12 13:00 | WS Wanderers Women vs Canberra United Women | BLV Củ Cải
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-9912143_lhd.m3u8?auth_key=1798381596-0-0-5cf5b002b1477efe6262790daaa8be16
+https://pull.niues.live/live/stream-9912091_lhd.m3u8?auth_key=1798400926-0-0-0e0d6d09a177babcb377984beb39b953
 
-#EXTINF:-1 tvg-id="socolive-326280-9912130" tvg-name="27/12 23:15 | Cesena vs Pisa | BLV A TÚ" tvg-logo="https://sta.vnres.co/file/common/20261224/5d9408e158960859714c2e66e9eef5c9.png" group-title="Socolive",27/12 23:15 | Cesena vs Pisa | BLV A TÚ
+#EXTINF:-1 tvg-id="socolive-326309-380460" tvg-name="28/12 13:00 | WS Wanderers Women vs Canberra United Women | BLV ENZO" tvg-logo="https://sta.vnres.co/file/common/20261225/d92b6ec225ec1e16aaae3e666421f303.png" group-title="Socolive",28/12 13:00 | WS Wanderers Women vs Canberra United Women | BLV ENZO
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-9912130_lhd.m3u8?auth_key=1798324660-0-0-42507feb53204ad54857696c9f0dcdac
+https://pull.niues.live/live/stream-380460_lhd.m3u8?auth_key=1798372359-0-0-f1ae457017b71cbaa6d6a5009b9b2646
 
-#EXTINF:-1 tvg-id="socolive-326280-602019" tvg-name="27/12 23:15 | Cesena vs Pisa | BLV RYO" tvg-logo="https://sta.vnres.co/file/common/20261224/5d9408e158960859714c2e66e9eef5c9.png" group-title="Socolive",27/12 23:15 | Cesena vs Pisa | BLV RYO
+#EXTINF:-1 tvg-id="socolive-326309-9912127" tvg-name="28/12 13:00 | WS Wanderers Women vs Canberra United Women | BLV PIRLO" tvg-logo="https://sta.vnres.co/file/common/20261225/d92b6ec225ec1e16aaae3e666421f303.png" group-title="Socolive",28/12 13:00 | WS Wanderers Women vs Canberra United Women | BLV PIRLO
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niur.live/live/stream-602019_lhd.m3u8?txSecret=f104e0bded1a32dbdbcc81c3561d822d&txTime=6b316d28
+https://pull.niur.live/live/stream-9912127_lhd.m3u8?txSecret=1c4526b3028ed2de6875cadbe1557f03&txTime=6b31acc4
 
-#EXTINF:-1 tvg-id="socolive-326281-9912146" tvg-name="27/12 23:30 | Manchester United vs Nottingham Forest | BLV CUỘI" tvg-logo="https://sta.vnres.co/file/common/20261224/56b5850ef3e5ea75a331bd0927d4b70a.png" group-title="Socolive",27/12 23:30 | Manchester United vs Nottingham Forest | BLV CUỘI
+#EXTINF:-1 tvg-id="socolive-326309-9912110" tvg-name="28/12 13:00 | WS Wanderers Women vs Canberra United Women | BLV ĐỐM" tvg-logo="https://sta.vnres.co/file/common/20261225/d92b6ec225ec1e16aaae3e666421f303.png" group-title="Socolive",28/12 13:00 | WS Wanderers Women vs Canberra United Women | BLV ĐỐM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-9912146_lhd.m3u8?auth_key=1798385832-0-0-3261b8f7e3097356abcfb529310e29c6
+https://pull.niur.live/live/stream-9912110_lhd.m3u8?txSecret=cfc11d1afd26e98d059d86e7c5058ea7&txTime=6b31ac7e
 
-#EXTINF:-1 tvg-id="socolive-326281-9912091" tvg-name="27/12 23:30 | Manchester United vs Nottingham Forest | BLV Củ Cải" tvg-logo="https://sta.vnres.co/file/common/20261224/56b5850ef3e5ea75a331bd0927d4b70a.png" group-title="Socolive",27/12 23:30 | Manchester United vs Nottingham Forest | BLV Củ Cải
+#EXTINF:-1 tvg-id="socolive-326309-9912140" tvg-name="28/12 13:00 | WS Wanderers Women vs Canberra United Women | SAO LA" tvg-logo="https://sta.vnres.co/file/common/20261225/d92b6ec225ec1e16aaae3e666421f303.png" group-title="Socolive",28/12 13:00 | WS Wanderers Women vs Canberra United Women | SAO LA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-9912091_lhd.m3u8?auth_key=1798385832-0-0-ecdcb19da9ddbd293ee9b6b947b5ea3d
+https://pull.niur.live/live/stream-9912140_lhd.m3u8?txSecret=4cbdd0e18c86f630f93e28eb9dbd8ff0&txTime=6b31acec
 
-#EXTINF:-1 tvg-id="socolive-326281-622241" tvg-name="27/12 23:30 | Manchester United vs Nottingham Forest | BLV HEHE" tvg-logo="https://sta.vnres.co/file/common/20261224/56b5850ef3e5ea75a331bd0927d4b70a.png" group-title="Socolive",27/12 23:30 | Manchester United vs Nottingham Forest | BLV HEHE
+#EXTINF:-1 tvg-id="socolive-326309-9912116" tvg-name="28/12 13:00 | WS Wanderers Women vs Canberra United Women | THẠCH TÚ" tvg-logo="https://sta.vnres.co/file/common/20261225/d92b6ec225ec1e16aaae3e666421f303.png" group-title="Socolive",28/12 13:00 | WS Wanderers Women vs Canberra United Women | THẠCH TÚ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-622241_lhd.m3u8?auth_key=1798385832-0-0-469bcd74578c9c6a748b15677a78dd92
+https://pull.niur.live/live/stream-9912116_lhd.m3u8?txSecret=007d89780e921a3049011883f1a3e2bb&txTime=6b31ac25
 
-#EXTINF:-1 tvg-id="socolive-326281-9912141" tvg-name="27/12 23:30 | Manchester United vs Nottingham Forest | BLV MESSI" tvg-logo="https://sta.vnres.co/file/common/20261224/56b5850ef3e5ea75a331bd0927d4b70a.png" group-title="Socolive",27/12 23:30 | Manchester United vs Nottingham Forest | BLV MESSI
+#EXTINF:-1 tvg-id="socolive-326310-9912146" tvg-name="28/12 15:00 | Sydney FC vs Macarthur FC | BLV CUỘI" tvg-logo="https://sta.vnres.co/file/common/20261225/80f0d29b871fdb207a354698e406213e.png" group-title="Socolive",28/12 15:00 | Sydney FC vs Macarthur FC | BLV CUỘI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-9912141_lhd.m3u8?auth_key=1798316881-0-0-af25ebea6bd14e86ad2fc61d412603a6
+https://pull.niues.live/live/stream-9912146_lhd.m3u8?auth_key=1798404432-0-0-4af199ba14fdfc91fff4b389c58061f8
 
-#EXTINF:-1 tvg-id="socolive-326281-9912127" tvg-name="27/12 23:30 | Manchester United vs Nottingham Forest | BLV PIRLO" tvg-logo="https://sta.vnres.co/file/common/20261224/56b5850ef3e5ea75a331bd0927d4b70a.png" group-title="Socolive",27/12 23:30 | Manchester United vs Nottingham Forest | BLV PIRLO
+#EXTINF:-1 tvg-id="socolive-326310-9912091" tvg-name="28/12 15:00 | Sydney FC vs Macarthur FC | BLV Củ Cải" tvg-logo="https://sta.vnres.co/file/common/20261225/80f0d29b871fdb207a354698e406213e.png" group-title="Socolive",28/12 15:00 | Sydney FC vs Macarthur FC | BLV Củ Cải
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niur.live/live/stream-9912127_lhd.m3u8?txSecret=6fc37a955aed9c6cbf77874d08648e4d&txTime=6b3176f8
+https://pull.niues.live/live/stream-9912091_lhd.m3u8?auth_key=1798400926-0-0-0e0d6d09a177babcb377984beb39b953
 
-#EXTINF:-1 tvg-id="socolive-326281-9912041" tvg-name="27/12 23:30 | Manchester United vs Nottingham Forest | BLV TAP" tvg-logo="https://sta.vnres.co/file/common/20261224/56b5850ef3e5ea75a331bd0927d4b70a.png" group-title="Socolive",27/12 23:30 | Manchester United vs Nottingham Forest | BLV TAP
+#EXTINF:-1 tvg-id="socolive-326310-622241" tvg-name="28/12 15:00 | Sydney FC vs Macarthur FC | BLV HEHE" tvg-logo="https://sta.vnres.co/file/common/20261225/80f0d29b871fdb207a354698e406213e.png" group-title="Socolive",28/12 15:00 | Sydney FC vs Macarthur FC | BLV HEHE
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-9912041_lhd.m3u8?auth_key=1798385832-0-0-7c5cfe4a6a422093c7f8687543e2c9ae
+https://pull.niues.live/live/stream-622241_lhd.m3u8?auth_key=1798399699-0-0-2a7755370d4b5f000b46eabe2c65598c
 
-#EXTINF:-1 tvg-id="socolive-326281-9912110" tvg-name="27/12 23:30 | Manchester United vs Nottingham Forest | BLV ĐỐM" tvg-logo="https://sta.vnres.co/file/common/20261224/56b5850ef3e5ea75a331bd0927d4b70a.png" group-title="Socolive",27/12 23:30 | Manchester United vs Nottingham Forest | BLV ĐỐM
+#EXTINF:-1 tvg-id="socolive-326310-9912041" tvg-name="28/12 15:00 | Sydney FC vs Macarthur FC | BLV TAP" tvg-logo="https://sta.vnres.co/file/common/20261225/80f0d29b871fdb207a354698e406213e.png" group-title="Socolive",28/12 15:00 | Sydney FC vs Macarthur FC | BLV TAP
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niur.live/live/stream-9912110_lhd.m3u8?txSecret=1f3957a39157b62b89c8ed7b8e792239&txTime=6b3176f8
+https://pull.niues.live/live/stream-9912041_lhd.m3u8?auth_key=1798399461-0-0-c9a862abe2fd151beda75441a994771c
 
-#EXTINF:-1 tvg-id="socolive-326281-622240" tvg-name="27/12 23:30 | Manchester United vs Nottingham Forest | CURRY" tvg-logo="https://sta.vnres.co/file/common/20261224/56b5850ef3e5ea75a331bd0927d4b70a.png" group-title="Socolive",27/12 23:30 | Manchester United vs Nottingham Forest | CURRY
+#EXTINF:-1 tvg-id="socolive-326310-9912122" tvg-name="28/12 15:00 | Sydney FC vs Macarthur FC | RICKHANTER" tvg-logo="https://sta.vnres.co/file/common/20261225/80f0d29b871fdb207a354698e406213e.png" group-title="Socolive",28/12 15:00 | Sydney FC vs Macarthur FC | RICKHANTER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niur.live/live/stream-622240_lhd.m3u8?txSecret=548f3ef771a0f34b65fb394d571663a2&txTime=6b3176f8
+https://pull.niues.live/live/stream-9912122_lhd.m3u8?auth_key=1798399499-0-0-6a0bae113c8c065501ab9faff563516f
 
-#EXTINF:-1 tvg-id="socolive-326281-9912122" tvg-name="27/12 23:30 | Manchester United vs Nottingham Forest | RICKHANTER" tvg-logo="https://sta.vnres.co/file/common/20261224/56b5850ef3e5ea75a331bd0927d4b70a.png" group-title="Socolive",27/12 23:30 | Manchester United vs Nottingham Forest | RICKHANTER
+#EXTINF:-1 tvg-id="socolive-326310-9912145" tvg-name="28/12 15:00 | Sydney FC vs Macarthur FC | ĐAN HÓI" tvg-logo="https://sta.vnres.co/file/common/20261225/80f0d29b871fdb207a354698e406213e.png" group-title="Socolive",28/12 15:00 | Sydney FC vs Macarthur FC | ĐAN HÓI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-9912122_lhd.m3u8?auth_key=1798385832-0-0-708c51d36653c051f6c127ada56f2c4b
+https://pull.niues.live/live/stream-9912145_lhd.m3u8?auth_key=1798390544-0-0-cf9912cf75c1d68467e2a4bfcbcd784c
 
-#EXTINF:-1 tvg-id="socolive-326281-9912140" tvg-name="27/12 23:30 | Manchester United vs Nottingham Forest | SAO LA" tvg-logo="https://sta.vnres.co/file/common/20261224/56b5850ef3e5ea75a331bd0927d4b70a.png" group-title="Socolive",27/12 23:30 | Manchester United vs Nottingham Forest | SAO LA
+#EXTINF:-1 tvg-id="socolive-326311-627718" tvg-name="28/12 15:30 | Arema FC vs Persita Tangerang | A MÂN" tvg-logo="https://sta.vnres.co/file/common/20261225/bd997c028c817539bddd23a3aa3359d6.png" group-title="Socolive",28/12 15:30 | Arema FC vs Persita Tangerang | A MÂN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niur.live/live/stream-9912140_lhd.m3u8?txSecret=87a34b2c01fa1add0bf5afffb7b662cc&txTime=6b3176f8
+https://pull.niues.live/live/stream-627718_lhd.m3u8?auth_key=1798372453-0-0-d474d3caccaeae0dea4ddde84f47cb79
 
-#EXTINF:-1 tvg-id="socolive-326281-9912116" tvg-name="27/12 23:30 | Manchester United vs Nottingham Forest | THẠCH TÚ" tvg-logo="https://sta.vnres.co/file/common/20261224/56b5850ef3e5ea75a331bd0927d4b70a.png" group-title="Socolive",27/12 23:30 | Manchester United vs Nottingham Forest | THẠCH TÚ
+#EXTINF:-1 tvg-id="socolive-326311-235232" tvg-name="28/12 15:30 | Arema FC vs Persita Tangerang | A PÁO" tvg-logo="https://sta.vnres.co/file/common/20261225/bd997c028c817539bddd23a3aa3359d6.png" group-title="Socolive",28/12 15:30 | Arema FC vs Persita Tangerang | A PÁO
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niur.live/live/stream-9912116_lhd.m3u8?txSecret=e64dd6e65fd24272296d5f267d3d3608&txTime=6b3176f8
+https://pull.niues.live/live/stream-235232_lhd.m3u8?auth_key=1798383564-0-0-21c64d365947a1992e58bc89a2f970e6
 
-#EXTINF:-1 tvg-id="socolive-326281-9912144" tvg-name="27/12 23:30 | Manchester United vs Nottingham Forest | TẠ BIÊN GIỚI" tvg-logo="https://sta.vnres.co/file/common/20261224/56b5850ef3e5ea75a331bd0927d4b70a.png" group-title="Socolive",27/12 23:30 | Manchester United vs Nottingham Forest | TẠ BIÊN GIỚI
+#EXTINF:-1 tvg-id="socolive-326311-582342" tvg-name="28/12 15:30 | Arema FC vs Persita Tangerang | BLV CÒ" tvg-logo="https://sta.vnres.co/file/common/20261225/bd997c028c817539bddd23a3aa3359d6.png" group-title="Socolive",28/12 15:30 | Arema FC vs Persita Tangerang | BLV CÒ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1798385832-0-0-12e5d88480c54c9e615c4eb805d95773
+https://pull.niues.live/live/stream-582342_lhd.m3u8?auth_key=1798381489-0-0-dd60e5a87dd7b278f922f1683edd2225
 
-#EXTINF:-1 tvg-name="28/12 00:30 | KAA Gent vs Royal Antwerp | Nguyễn Đảm" tvg-logo="https://thesport-api.cdnx3.tech/assets/img/football/team/59e9be1ed056bdc0025f6064316485fe.png?size=xs" group-title="Vua San Co",28/12 00:30 | KAA Gent vs Royal Antwerp | Nguyễn Đảm
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
-https://wncdnhls-global01.losartang.org/live/vsc-channel-12.m3u8
+#EXTINF:-1 tvg-id="socolive-326311-9912110" tvg-name="28/12 15:30 | Arema FC vs Persita Tangerang | BLV ĐỐM" tvg-logo="https://sta.vnres.co/file/common/20261225/bd997c028c817539bddd23a3aa3359d6.png" group-title="Socolive",28/12 15:30 | Arema FC vs Persita Tangerang | BLV ĐỐM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niur.live/live/stream-9912110_lhd.m3u8?txSecret=cfc11d1afd26e98d059d86e7c5058ea7&txTime=6b31ac7e
 
-#EXTINF:-1 tvg-name="28/12 01:16 | KV Mechelen vs Zulte-Waregem | Trần Hoàng" tvg-logo="https://thesport-api.cdnx3.tech/assets/img/football/team/709f693365f30926be88929adfeae9f9.png?size=xs" group-title="Vua San Co",28/12 01:16 | KV Mechelen vs Zulte-Waregem | Trần Hoàng
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
-https://wncdnhls-global01.losartang.org/live/vsc-channel-19.m3u8
+#EXTINF:-1 tvg-id="socolive-326311-622240" tvg-name="28/12 15:30 | Arema FC vs Persita Tangerang | CURRY" tvg-logo="https://sta.vnres.co/file/common/20261225/bd997c028c817539bddd23a3aa3359d6.png" group-title="Socolive",28/12 15:30 | Arema FC vs Persita Tangerang | CURRY
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niur.live/live/stream-622240_lhd.m3u8?txSecret=780f171f7eb21aa1014979caab4420ad&txTime=6b31bfa0
 
-#EXTINF:-1 tvg-name="28/12 01:32 | Sampdoria vs Hellas Verona | Nguyễn Nhạc" tvg-logo="https://thesport-api.cdnx3.tech/assets/img/football/team/50f7236acb882158a34df0e39900acc2.png?size=xs" group-title="Vua San Co",28/12 01:32 | Sampdoria vs Hellas Verona | Nguyễn Nhạc
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
-https://wncdnhls-global01.losartang.org/live/vsc-channel-13.m3u8
+#EXTINF:-1 tvg-id="socolive-326311-9912140" tvg-name="28/12 15:30 | Arema FC vs Persita Tangerang | SAO LA" tvg-logo="https://sta.vnres.co/file/common/20261225/bd997c028c817539bddd23a3aa3359d6.png" group-title="Socolive",28/12 15:30 | Arema FC vs Persita Tangerang | SAO LA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niur.live/live/stream-9912140_lhd.m3u8?txSecret=4cbdd0e18c86f630f93e28eb9dbd8ff0&txTime=6b31acec
 
-#EXTINF:-1 tvg-name="28/12 02:00 | Crystal Palace vs Arsenal | Ngô Quyền" tvg-logo="https://thesport-api.cdnx3.tech/assets/img/football/team/6c4a14d88b0c4ffc950b06ac67257e97.png?size=xs" group-title="Vua San Co",28/12 02:00 | Crystal Palace vs Arsenal | Ngô Quyền
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
-https://wncdnhls-global01.losartang.org/live/vsc-channel-10.m3u8
+#EXTINF:-1 tvg-id="socolive-326332-9912106" tvg-name="28/12 17:00 | Hana Bank W vs Samsung Blue Minx W | BRIAN" tvg-logo="https://sta.vnres.co/file/common/20261226/58c186bb4c151e9b204a1951a4086329.png" group-title="Socolive",28/12 17:00 | Hana Bank W vs Samsung Blue Minx W | BRIAN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-9912106_lhd.m3u8?auth_key=1798381958-0-0-4f344010be81f9d4129cfdca8202ac9d
+
+#EXTINF:-1 tvg-id="socolive-326332-9912115" tvg-name="28/12 17:00 | Hana Bank W vs Samsung Blue Minx W | CHAN SENA" tvg-logo="https://sta.vnres.co/file/common/20261226/58c186bb4c151e9b204a1951a4086329.png" group-title="Socolive",28/12 17:00 | Hana Bank W vs Samsung Blue Minx W | CHAN SENA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-9912115_lhd.m3u8?auth_key=1798395584-0-0-98d89c44ee2967f5c3111ea551cb6a32
+
+#EXTINF:-1 tvg-id="socolive-326331-356042" tvg-name="28/12 17:00 | Wonju DB vs Suwon KT | A CHÈ" tvg-logo="https://sta.vnres.co/file/common/20261226/825fac61a82573f65b0a98ebb618e305.png" group-title="Socolive",28/12 17:00 | Wonju DB vs Suwon KT | A CHÈ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-356042_lhd.m3u8?auth_key=1798367533-0-0-d10fa782e7f9c10a301bc76fc8e380ba
+
+#EXTINF:-1 tvg-id="socolive-326331-9912099" tvg-name="28/12 17:00 | Wonju DB vs Suwon KT | ZERO" tvg-logo="https://sta.vnres.co/file/common/20261226/825fac61a82573f65b0a98ebb618e305.png" group-title="Socolive",28/12 17:00 | Wonju DB vs Suwon KT | ZERO
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-9912099_lhd.m3u8?auth_key=1798395447-0-0-e46a469eabcb2679d761c9e5aec27ba0
+
+#EXTINF:-1 tvg-id="socolive-326312-304148" tvg-name="28/12 18:00 | Warin Chamrap vs Romklao United | BLV LUCAS" tvg-logo="https://sta.vnres.co/file/common/20261225/39c598ddd21b3a9acd07bfd82d0e006d.png" group-title="Socolive",28/12 18:00 | Warin Chamrap vs Romklao United | BLV LUCAS
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-304148_lhd.m3u8?auth_key=1798362231-0-0-8d7c954868aff3634e68fac084b74097
+
+#EXTINF:-1 tvg-id="socolive-326312-9912119" tvg-name="28/12 18:00 | Warin Chamrap vs Romklao United | HẢI THANH" tvg-logo="https://sta.vnres.co/file/common/20261225/39c598ddd21b3a9acd07bfd82d0e006d.png" group-title="Socolive",28/12 18:00 | Warin Chamrap vs Romklao United | HẢI THANH
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-9912119_lhd.m3u8?auth_key=1798354819-0-0-050ed4207d4d3f9639ce15b45b0b76ab
+
+#EXTINF:-1 tvg-id="socolive-326312-527384" tvg-name="28/12 18:00 | Warin Chamrap vs Romklao United | LÃO LÂM" tvg-logo="https://sta.vnres.co/file/common/20261225/39c598ddd21b3a9acd07bfd82d0e006d.png" group-title="Socolive",28/12 18:00 | Warin Chamrap vs Romklao United | LÃO LÂM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-527384_lhd.m3u8?auth_key=1798404432-0-0-2437caafaa587775160543be9afdc3d7
+
+#EXTINF:-1 tvg-id="socolive-326312-501412" tvg-name="28/12 18:00 | Warin Chamrap vs Romklao United | XUÂN SON" tvg-logo="https://sta.vnres.co/file/common/20261225/39c598ddd21b3a9acd07bfd82d0e006d.png" group-title="Socolive",28/12 18:00 | Warin Chamrap vs Romklao United | XUÂN SON
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niur.live/live/stream-501412_lhd.m3u8?txSecret=e50f1bbd48a3ce9bab34bb965588f2f8&txTime=6b31bb3c
+
+#EXTINF:-1 tvg-id="socolive-326333-9912112" tvg-name="28/12 18:35 | Sichuan vs Beijing | BLV HENRY" tvg-logo="https://sta.vnres.co/file/common/20261226/1dda12bf3621033fa1ee69e6c3562475.png" group-title="Socolive",28/12 18:35 | Sichuan vs Beijing | BLV HENRY
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-9912112_lhd.m3u8?auth_key=1798394624-0-0-a0b239994efa8c3128bf87c2e8460e0b
+
+#EXTINF:-1 tvg-id="socolive-326313-622241" tvg-name="28/12 19:00 | Borneo FC Samarinda vs Madura United | BLV HEHE" tvg-logo="https://sta.vnres.co/file/common/20261225/c52dce460d4169baf3f48e2d99f7153d.png" group-title="Socolive",28/12 19:00 | Borneo FC Samarinda vs Madura United | BLV HEHE
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-622241_lhd.m3u8?auth_key=1798399699-0-0-2a7755370d4b5f000b46eabe2c65598c
+
+#EXTINF:-1 tvg-id="socolive-326313-9912127" tvg-name="28/12 19:00 | Borneo FC Samarinda vs Madura United | BLV PIRLO" tvg-logo="https://sta.vnres.co/file/common/20261225/c52dce460d4169baf3f48e2d99f7153d.png" group-title="Socolive",28/12 19:00 | Borneo FC Samarinda vs Madura United | BLV PIRLO
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niur.live/live/stream-9912127_lhd.m3u8?txSecret=1c4526b3028ed2de6875cadbe1557f03&txTime=6b31acc4
+
+#EXTINF:-1 tvg-id="socolive-326313-9912041" tvg-name="28/12 19:00 | Borneo FC Samarinda vs Madura United | BLV TAP" tvg-logo="https://sta.vnres.co/file/common/20261225/c52dce460d4169baf3f48e2d99f7153d.png" group-title="Socolive",28/12 19:00 | Borneo FC Samarinda vs Madura United | BLV TAP
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-9912041_lhd.m3u8?auth_key=1798399461-0-0-c9a862abe2fd151beda75441a994771c
+
+#EXTINF:-1 tvg-id="socolive-326313-9912008" tvg-name="28/12 19:00 | Borneo FC Samarinda vs Madura United | BLV TOMIA" tvg-logo="https://sta.vnres.co/file/common/20261225/c52dce460d4169baf3f48e2d99f7153d.png" group-title="Socolive",28/12 19:00 | Borneo FC Samarinda vs Madura United | BLV TOMIA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-9912008_lhd.m3u8?auth_key=1798365199-0-0-56548523d61c92b815f5d7acd8abfdc2
+
+#EXTINF:-1 tvg-id="socolive-326313-9912122" tvg-name="28/12 19:00 | Borneo FC Samarinda vs Madura United | RICKHANTER" tvg-logo="https://sta.vnres.co/file/common/20261225/c52dce460d4169baf3f48e2d99f7153d.png" group-title="Socolive",28/12 19:00 | Borneo FC Samarinda vs Madura United | RICKHANTER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-9912122_lhd.m3u8?auth_key=1798399499-0-0-6a0bae113c8c065501ab9faff563516f
+
+#EXTINF:-1 tvg-id="socolive-326313-9912116" tvg-name="28/12 19:00 | Borneo FC Samarinda vs Madura United | THẠCH TÚ" tvg-logo="https://sta.vnres.co/file/common/20261225/c52dce460d4169baf3f48e2d99f7153d.png" group-title="Socolive",28/12 19:00 | Borneo FC Samarinda vs Madura United | THẠCH TÚ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niur.live/live/stream-9912116_lhd.m3u8?txSecret=007d89780e921a3049011883f1a3e2bb&txTime=6b31ac25
+
+#EXTINF:-1 tvg-id="socolive-326314-626841" tvg-name="28/12 19:30 | Al-Jandal vs Al Ula FC | ASHAHI" tvg-logo="https://sta.vnres.co/file/common/20261225/6a9edc54b97d700e7f51b014b936ecc4.png" group-title="Socolive",28/12 19:30 | Al-Jandal vs Al Ula FC | ASHAHI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-626841_lhd.m3u8?auth_key=1798390567-0-0-aa9980d46843838316612ad80775250a
+
+#EXTINF:-1 tvg-id="socolive-326314-597929" tvg-name="28/12 19:30 | Al-Jandal vs Al Ula FC | BLV CÁO" tvg-logo="https://sta.vnres.co/file/common/20261225/6a9edc54b97d700e7f51b014b936ecc4.png" group-title="Socolive",28/12 19:30 | Al-Jandal vs Al Ula FC | BLV CÁO
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-597929_lhd.m3u8?auth_key=1798380111-0-0-491d3453aea5864bc2cc2d9e0b24725e
+
+#EXTINF:-1 tvg-id="socolive-326314-620797" tvg-name="28/12 19:30 | Al-Jandal vs Al Ula FC | BÒ TƯƠI" tvg-logo="https://sta.vnres.co/file/common/20261225/6a9edc54b97d700e7f51b014b936ecc4.png" group-title="Socolive",28/12 19:30 | Al-Jandal vs Al Ula FC | BÒ TƯƠI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-620797_lhd.m3u8?auth_key=1798373840-0-0-73c9a4660a756063d3bf485fab962428
+
+#EXTINF:-1 tvg-id="socolive-326314-630744" tvg-name="28/12 19:30 | Al-Jandal vs Al Ula FC | ZEUS" tvg-logo="https://sta.vnres.co/file/common/20261225/6a9edc54b97d700e7f51b014b936ecc4.png" group-title="Socolive",28/12 19:30 | Al-Jandal vs Al Ula FC | ZEUS
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-630744_lhd.m3u8?auth_key=1798373541-0-0-c9ce7fdde3eab8cd4d3ca48ab8e30d10
+
+#EXTINF:-1 tvg-id="socolive-326315-283501" tvg-name="28/12 19:30 | Al-Tai vs Al Jeel | BLV KAN" tvg-logo="https://sta.vnres.co/file/common/20261225/5d9c85d3f47b53f196035ef74b14cb76.png" group-title="Socolive",28/12 19:30 | Al-Tai vs Al Jeel | BLV KAN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niur.live/live/stream-283501_lhd.m3u8?txSecret=185e75f990d3c391b42277ab88497b91&txTime=6b315fae
+
+#EXTINF:-1 tvg-id="socolive-326315-9912102" tvg-name="28/12 19:30 | Al-Tai vs Al Jeel | BLV RÔSI" tvg-logo="https://sta.vnres.co/file/common/20261225/5d9c85d3f47b53f196035ef74b14cb76.png" group-title="Socolive",28/12 19:30 | Al-Tai vs Al Jeel | BLV RÔSI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niur.live/live/stream-9912102_lhd.m3u8?txSecret=5e6739ba43db4cfd6f43b472d19b8efa&txTime=6b316e69
+
+#EXTINF:-1 tvg-id="socolive-326315-603255" tvg-name="28/12 19:30 | Al-Tai vs Al Jeel | JINWOO" tvg-logo="https://sta.vnres.co/file/common/20261225/5d9c85d3f47b53f196035ef74b14cb76.png" group-title="Socolive",28/12 19:30 | Al-Tai vs Al Jeel | JINWOO
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-603255_lhd.m3u8?auth_key=1798383343-0-0-e2aa1fd79335f25f5f0d42ac7d7f9359
+
+#EXTINF:-1 tvg-id="socolive-326315-9912124" tvg-name="28/12 19:30 | Al-Tai vs Al Jeel | KENCHU" tvg-logo="https://sta.vnres.co/file/common/20261225/5d9c85d3f47b53f196035ef74b14cb76.png" group-title="Socolive",28/12 19:30 | Al-Tai vs Al Jeel | KENCHU
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-9912124_lhd.m3u8?auth_key=1798383402-0-0-10dad74532b6605d0c35a4512700a413
+
+#EXTINF:-1 tvg-id="socolive-326316-627718" tvg-name="28/12 20:00 | Al-Arabi SC vs Lusail SC | A MÂN" tvg-logo="https://sta.vnres.co/file/common/20261225/0d561440e7ab7e7762166e83a8f08e44.png" group-title="Socolive",28/12 20:00 | Al-Arabi SC vs Lusail SC | A MÂN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-627718_lhd.m3u8?auth_key=1798372453-0-0-d474d3caccaeae0dea4ddde84f47cb79
+
+#EXTINF:-1 tvg-id="socolive-326316-327159" tvg-name="28/12 20:00 | Al-Arabi SC vs Lusail SC | BLV COCA" tvg-logo="https://sta.vnres.co/file/common/20261225/0d561440e7ab7e7762166e83a8f08e44.png" group-title="Socolive",28/12 20:00 | Al-Arabi SC vs Lusail SC | BLV COCA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-327159_lhd.m3u8?auth_key=1798398452-0-0-cc44220dfc6cc0d97dd2bea46bff8437
+
+#EXTINF:-1 tvg-id="socolive-326316-9912135" tvg-name="28/12 20:00 | Al-Arabi SC vs Lusail SC | BLV PEWPEW" tvg-logo="https://sta.vnres.co/file/common/20261225/0d561440e7ab7e7762166e83a8f08e44.png" group-title="Socolive",28/12 20:00 | Al-Arabi SC vs Lusail SC | BLV PEWPEW
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-9912135_lhd.m3u8?auth_key=1798381607-0-0-53fd4db436ee0940d1c41d820e8a3162
+
+#EXTINF:-1 tvg-id="socolive-326316-9912009" tvg-name="28/12 20:00 | Al-Arabi SC vs Lusail SC | TYPN" tvg-logo="https://sta.vnres.co/file/common/20261225/0d561440e7ab7e7762166e83a8f08e44.png" group-title="Socolive",28/12 20:00 | Al-Arabi SC vs Lusail SC | TYPN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niur.live/live/stream-9912009_lhd.m3u8?txSecret=adc92c1f04cbb923ac5fc90868e11ea1&txTime=6b314766
+
+#EXTINF:-1 tvg-id="socolive-326316-9912144" tvg-name="28/12 20:00 | Al-Arabi SC vs Lusail SC | TẠ BIÊN GIỚI" tvg-logo="https://sta.vnres.co/file/common/20261225/0d561440e7ab7e7762166e83a8f08e44.png" group-title="Socolive",28/12 20:00 | Al-Arabi SC vs Lusail SC | TẠ BIÊN GIỚI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1798399667-0-0-06ae33401ab852352bcf1c63e46d067d
+
+#EXTINF:-1 tvg-id="socolive-326316-9912145" tvg-name="28/12 20:00 | Al-Arabi SC vs Lusail SC | ĐAN HÓI" tvg-logo="https://sta.vnres.co/file/common/20261225/0d561440e7ab7e7762166e83a8f08e44.png" group-title="Socolive",28/12 20:00 | Al-Arabi SC vs Lusail SC | ĐAN HÓI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-9912145_lhd.m3u8?auth_key=1798390544-0-0-cf9912cf75c1d68467e2a4bfcbcd784c
+
+#EXTINF:-1 tvg-id="socolive-326317-491873" tvg-name="28/12 21:50 | Al-Anwar Club vs Al-Raed SFC | BLV VIP" tvg-logo="https://sta.vnres.co/file/common/20261225/ee1cca2f6c2daf2ba076482bf8bbe3c6.png" group-title="Socolive",28/12 21:50 | Al-Anwar Club vs Al-Raed SFC | BLV VIP
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niur.live/live/stream-491873_lhd.m3u8?txSecret=7d8d5619fcdc919c992199660f1abf42&txTime=6b316e19
+
+#EXTINF:-1 tvg-id="socolive-326317-372746" tvg-name="28/12 21:50 | Al-Anwar Club vs Al-Raed SFC | BLV YONE" tvg-logo="https://sta.vnres.co/file/common/20261225/ee1cca2f6c2daf2ba076482bf8bbe3c6.png" group-title="Socolive",28/12 21:50 | Al-Anwar Club vs Al-Raed SFC | BLV YONE
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-372746_lhd.m3u8?auth_key=1798379295-0-0-38613aabd600704f817590b9390a2287
+
+#EXTINF:-1 tvg-id="socolive-326317-623743" tvg-name="28/12 21:50 | Al-Anwar Club vs Al-Raed SFC | KINH VÂN" tvg-logo="https://sta.vnres.co/file/common/20261225/ee1cca2f6c2daf2ba076482bf8bbe3c6.png" group-title="Socolive",28/12 21:50 | Al-Anwar Club vs Al-Raed SFC | KINH VÂN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-623743_lhd.m3u8?auth_key=1798404432-0-0-f178f2e49e73ead703ffb61dab671da2
+
+#EXTINF:-1 tvg-id="socolive-326317-9912129" tvg-name="28/12 21:50 | Al-Anwar Club vs Al-Raed SFC | QUỐC KHÁNH" tvg-logo="https://sta.vnres.co/file/common/20261225/ee1cca2f6c2daf2ba076482bf8bbe3c6.png" group-title="Socolive",28/12 21:50 | Al-Anwar Club vs Al-Raed SFC | QUỐC KHÁNH
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-9912129_lhd.m3u8?auth_key=1798379750-0-0-b9c55a59ee7a1797e27d8627e21820b0
+
+#EXTINF:-1 tvg-id="socolive-326318-632735" tvg-name="28/12 22:00 | El Gounah vs Ghazl El Mahallah | A CHOÉN" tvg-logo="https://sta.vnres.co/file/common/20261225/42fb1a6ecdb01accf92ab8388ca27473.png" group-title="Socolive",28/12 22:00 | El Gounah vs Ghazl El Mahallah | A CHOÉN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-632735_lhd.m3u8?auth_key=1798390555-0-0-c6798adfeb5e80b3bb097fba979ad665
+
+#EXTINF:-1 tvg-id="socolive-326318-235232" tvg-name="28/12 22:00 | El Gounah vs Ghazl El Mahallah | A PÁO" tvg-logo="https://sta.vnres.co/file/common/20261225/42fb1a6ecdb01accf92ab8388ca27473.png" group-title="Socolive",28/12 22:00 | El Gounah vs Ghazl El Mahallah | A PÁO
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-235232_lhd.m3u8?auth_key=1798383564-0-0-21c64d365947a1992e58bc89a2f970e6
+
+#EXTINF:-1 tvg-id="socolive-326318-327159" tvg-name="28/12 22:00 | El Gounah vs Ghazl El Mahallah | BLV COCA" tvg-logo="https://sta.vnres.co/file/common/20261225/42fb1a6ecdb01accf92ab8388ca27473.png" group-title="Socolive",28/12 22:00 | El Gounah vs Ghazl El Mahallah | BLV COCA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-327159_lhd.m3u8?auth_key=1798398452-0-0-cc44220dfc6cc0d97dd2bea46bff8437
+
+#EXTINF:-1 tvg-id="socolive-326318-9912128" tvg-name="28/12 22:00 | El Gounah vs Ghazl El Mahallah | CACAO" tvg-logo="https://sta.vnres.co/file/common/20261225/42fb1a6ecdb01accf92ab8388ca27473.png" group-title="Socolive",28/12 22:00 | El Gounah vs Ghazl El Mahallah | CACAO
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-9912128_lhd.m3u8?auth_key=1798383564-0-0-8484e4b6de61c0196864b7cf35d307b3
+
+#EXTINF:-1 tvg-id="socolive-326318-552832" tvg-name="28/12 22:00 | El Gounah vs Ghazl El Mahallah | LOGAN" tvg-logo="https://sta.vnres.co/file/common/20261225/42fb1a6ecdb01accf92ab8388ca27473.png" group-title="Socolive",28/12 22:00 | El Gounah vs Ghazl El Mahallah | LOGAN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-552832_lhd.m3u8?auth_key=1798383515-0-0-26128fa2d8a8211cf1f27c1730390fcd
+
+#EXTINF:-1 tvg-id="socolive-326318-9912009" tvg-name="28/12 22:00 | El Gounah vs Ghazl El Mahallah | TYPN" tvg-logo="https://sta.vnres.co/file/common/20261225/42fb1a6ecdb01accf92ab8388ca27473.png" group-title="Socolive",28/12 22:00 | El Gounah vs Ghazl El Mahallah | TYPN
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niur.live/live/stream-9912009_lhd.m3u8?txSecret=adc92c1f04cbb923ac5fc90868e11ea1&txTime=6b314766
+
+#EXTINF:-1 tvg-id="socolive-326319-632627" tvg-name="28/12 22:00 | El Mokawloon El Arab vs Abou Qir Fertilizers SC | BLV DOGI" tvg-logo="https://sta.vnres.co/file/common/20261225/b0652ae4637b1e3d10bc783566d8b5fa.png" group-title="Socolive",28/12 22:00 | El Mokawloon El Arab vs Abou Qir Fertilizers SC | BLV DOGI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niur.live/live/stream-632627_lhd.m3u8?txSecret=01d0077839f9b43aa91fbba72f9cf691&txTime=6b31a17b
+
+#EXTINF:-1 tvg-id="socolive-326319-9912141" tvg-name="28/12 22:00 | El Mokawloon El Arab vs Abou Qir Fertilizers SC | BLV MESSI" tvg-logo="https://sta.vnres.co/file/common/20261225/b0652ae4637b1e3d10bc783566d8b5fa.png" group-title="Socolive",28/12 22:00 | El Mokawloon El Arab vs Abou Qir Fertilizers SC | BLV MESSI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-9912141_lhd.m3u8?auth_key=1798404432-0-0-b93e37921041e98eb8d2e56012a2f776
+
+#EXTINF:-1 tvg-id="socolive-326319-9912135" tvg-name="28/12 22:00 | El Mokawloon El Arab vs Abou Qir Fertilizers SC | BLV PEWPEW" tvg-logo="https://sta.vnres.co/file/common/20261225/b0652ae4637b1e3d10bc783566d8b5fa.png" group-title="Socolive",28/12 22:00 | El Mokawloon El Arab vs Abou Qir Fertilizers SC | BLV PEWPEW
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-9912135_lhd.m3u8?auth_key=1798381607-0-0-53fd4db436ee0940d1c41d820e8a3162
+
+#EXTINF:-1 tvg-id="socolive-326319-630172" tvg-name="28/12 22:00 | El Mokawloon El Arab vs Abou Qir Fertilizers SC | MEOMEO" tvg-logo="https://sta.vnres.co/file/common/20261225/b0652ae4637b1e3d10bc783566d8b5fa.png" group-title="Socolive",28/12 22:00 | El Mokawloon El Arab vs Abou Qir Fertilizers SC | MEOMEO
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-630172_lhd.m3u8?auth_key=1798390437-0-0-50c7fd7fe8676b1442b2edb388b365ef
+
+#EXTINF:-1 tvg-id="socolive-326319-9912131" tvg-name="28/12 22:00 | El Mokawloon El Arab vs Abou Qir Fertilizers SC | REDBULL" tvg-logo="https://sta.vnres.co/file/common/20261225/b0652ae4637b1e3d10bc783566d8b5fa.png" group-title="Socolive",28/12 22:00 | El Mokawloon El Arab vs Abou Qir Fertilizers SC | REDBULL
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-9912131_lhd.m3u8?auth_key=1798384414-0-0-1cf162e637f4840b1faffa9cba77dd7f
+
+#EXTINF:-1 tvg-id="socolive-326319-9912144" tvg-name="28/12 22:00 | El Mokawloon El Arab vs Abou Qir Fertilizers SC | TẠ BIÊN GIỚI" tvg-logo="https://sta.vnres.co/file/common/20261225/b0652ae4637b1e3d10bc783566d8b5fa.png" group-title="Socolive",28/12 22:00 | El Mokawloon El Arab vs Abou Qir Fertilizers SC | TẠ BIÊN GIỚI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-9912144_lhd.m3u8?auth_key=1798399667-0-0-06ae33401ab852352bcf1c63e46d067d
+
+#EXTINF:-1 tvg-id="socolive-326320-459401" tvg-name="28/12 22:30 | Al Kharaitiyat vs Al Bidda SC | BLV BÉO" tvg-logo="https://sta.vnres.co/file/common/20261225/fc2b884ab2ce29457e1813040f4f18db.jpg" group-title="Socolive",28/12 22:30 | Al Kharaitiyat vs Al Bidda SC | BLV BÉO
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niur.live/live/stream-459401_lhd.m3u8?txSecret=47d0840fd3a1a41f6ad02baf1de1bca4&txTime=6b31bfa0
+
+#EXTINF:-1 tvg-id="socolive-326320-621843" tvg-name="28/12 22:30 | Al Kharaitiyat vs Al Bidda SC | BLV BẢY" tvg-logo="https://sta.vnres.co/file/common/20261225/fc2b884ab2ce29457e1813040f4f18db.jpg" group-title="Socolive",28/12 22:30 | Al Kharaitiyat vs Al Bidda SC | BLV BẢY
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-621843_lhd.m3u8?auth_key=1798384440-0-0-150b1e6f59d78a211a8c0efc739b473c
+
+#EXTINF:-1 tvg-id="socolive-326320-380460" tvg-name="28/12 22:30 | Al Kharaitiyat vs Al Bidda SC | BLV ENZO" tvg-logo="https://sta.vnres.co/file/common/20261225/fc2b884ab2ce29457e1813040f4f18db.jpg" group-title="Socolive",28/12 22:30 | Al Kharaitiyat vs Al Bidda SC | BLV ENZO
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-380460_lhd.m3u8?auth_key=1798372359-0-0-f1ae457017b71cbaa6d6a5009b9b2646
+
+#EXTINF:-1 tvg-id="socolive-326320-534055" tvg-name="28/12 22:30 | Al Kharaitiyat vs Al Bidda SC | BLV RAMBO" tvg-logo="https://sta.vnres.co/file/common/20261225/fc2b884ab2ce29457e1813040f4f18db.jpg" group-title="Socolive",28/12 22:30 | Al Kharaitiyat vs Al Bidda SC | BLV RAMBO
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niur.live/live/stream-534055_lhd.m3u8?txSecret=d62f2651b975be29d6dda5b9128aae0b&txTime=6b315f99
+
+#EXTINF:-1 tvg-id="socolive-326321-304148" tvg-name="28/12 22:30 | Al Shahaniya vs Al Mesaimeer Club | BLV LUCAS" tvg-logo="https://sta.vnres.co/file/common/20261225/4a7675dfbee52d1a39987516a367cff5.png" group-title="Socolive",28/12 22:30 | Al Shahaniya vs Al Mesaimeer Club | BLV LUCAS
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-304148_lhd.m3u8?auth_key=1798362231-0-0-8d7c954868aff3634e68fac084b74097
+
+#EXTINF:-1 tvg-id="socolive-326321-631377" tvg-name="28/12 22:30 | Al Shahaniya vs Al Mesaimeer Club | LAVIE" tvg-logo="https://sta.vnres.co/file/common/20261225/4a7675dfbee52d1a39987516a367cff5.png" group-title="Socolive",28/12 22:30 | Al Shahaniya vs Al Mesaimeer Club | LAVIE
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niur.live/live/stream-631377_lhd.m3u8?txSecret=b60f76cef2a26a08c7b0747baf8d6c37&txTime=6b319a6d
+
+#EXTINF:-1 tvg-id="socolive-326321-620084" tvg-name="28/12 22:30 | Al Shahaniya vs Al Mesaimeer Club | PEANUT" tvg-logo="https://sta.vnres.co/file/common/20261225/4a7675dfbee52d1a39987516a367cff5.png" group-title="Socolive",28/12 22:30 | Al Shahaniya vs Al Mesaimeer Club | PEANUT
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-620084_lhd.m3u8?auth_key=1798347995-0-0-6a1df310947ee9a6f4197aa2c5d1aa52
+
+#EXTINF:-1 tvg-id="socolive-326321-603914" tvg-name="28/12 22:30 | Al Shahaniya vs Al Mesaimeer Club | TRÀ ĐÁ" tvg-logo="https://sta.vnres.co/file/common/20261225/4a7675dfbee52d1a39987516a367cff5.png" group-title="Socolive",28/12 22:30 | Al Shahaniya vs Al Mesaimeer Club | TRÀ ĐÁ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-603914_lhd.m3u8?auth_key=1798385147-0-0-ba8c829ec91dc58b914b93d85ac80601
+
+#EXTINF:-1 tvg-id="socolive-326334-558264" tvg-name="28/12 23:00 | Bursaspor vs Petkim Spor | HUNTER" tvg-logo="https://sta.vnres.co/file/common/20261226/1c6a53e1cd230220184ad8c07688ed2c.png" group-title="Socolive",28/12 23:00 | Bursaspor vs Petkim Spor | HUNTER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pull.niues.live/live/stream-558264_lhd.m3u8?auth_key=1798394695-0-0-d41218042c8b6a9dc529246dad55a8e8
 
 #EXTINF:-1 tvg-name="28/12 15:00 | Sydney FC vs Macarthur FC | Lưu Bang" tvg-logo="https://thesport-api.cdnx3.tech/assets/img/football/team/a0c772584c00e1b6efd1c421344cd005.png?size=xs" group-title="Vua San Co",28/12 15:00 | Sydney FC vs Macarthur FC | Lưu Bang
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
@@ -252,30 +464,6 @@ https://wncdnhls-global01.losartang.org/live/vsc-channel-6.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1798049833_hd/1798049833_hd@720p.m3u8
 
-#EXTINF:-1 tvg-name="27/12 23:30 | Daniil Medvedev vs Lorenzo Musetti | Mù" tvg-logo="https://static.flashscore.com/res/image/data/QujxPtf5-6Z1AkBdk.png" group-title="Gio Vang",27/12 23:30 | Daniil Medvedev vs Lorenzo Musetti | Mù
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798378948_hd/1798378948_hd@720p.m3u8
-
-#EXTINF:-1 tvg-name="28/12 01:00 | Alexander Zverev vs Casper Ruud | Mù" tvg-logo="https://static.flashscore.com/res/image/data/tO5cePjl-2DqYxEbl.png" group-title="Gio Vang",28/12 01:00 | Alexander Zverev vs Casper Ruud | Mù
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798378439_hd/1798378439_hd@720p.m3u8
-
-#EXTINF:-1 tvg-name="28/12 01:00 | Arizona Cardinals vs New Orleans Saints | Riko" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/VKf35yOV-6xMtJMrQ2bGuA_96x96.png" group-title="Gio Vang",28/12 01:00 | Arizona Cardinals vs New Orleans Saints | Riko
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798378746_hd/1798378746_hd@720p.m3u8
-
-#EXTINF:-1 tvg-name="28/12 01:00 | Pyramids FC vs Zamalek | Fin" tvg-logo="https://images.keovip88.net/images/teams/pyramids-fc.png" group-title="Gio Vang",28/12 01:00 | Pyramids FC vs Zamalek | Fin
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798377797_hd/1798377797_hd@720p.m3u8
-
-#EXTINF:-1 tvg-name="28/12 02:00 | Crystal Palace vs Arsenal | Fan Arsenal: Ngọng" tvg-logo="https://images.keovip88.net/images/teams/crystal-palace.png" group-title="Gio Vang",28/12 02:00 | Crystal Palace vs Arsenal | Fan Arsenal: Ngọng
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798377976_hd/1798377976_hd@720p.m3u8
-
-#EXTINF:-1 tvg-name="28/12 02:00 | Crystal Palace vs Arsenal | Súp" tvg-logo="https://images.keovip88.net/images/teams/crystal-palace.png" group-title="Gio Vang",28/12 02:00 | Crystal Palace vs Arsenal | Súp
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://pzhgifbkllliv.vcdn.cloud/1798377963_hd/1798377963_hd@720p.m3u8
-
 #EXTINF:-1 tvg-name="28/12 02:15 | Giải vô địch phi tiêu thế giới PDC 2027 vs Round 3 Day 1 Evening | Nem" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeNJEBp5GfaoD6oJ8dGBFwjM7jSLwoKKjh4pgea7Lg-w&s=10" group-title="Gio Vang",28/12 02:15 | Giải vô địch phi tiêu thế giới PDC 2027 vs Round 3 Day 1 Evening | Nem
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1798378588_hd/1798378588_hd@720p.m3u8
@@ -287,6 +475,10 @@ https://pzhgifbkllliv.vcdn.cloud/1798378098_hd/1798378098_hd@720p.m3u8
 #EXTINF:-1 tvg-name="28/12 04:25 | San Francisco 49ers vs Kansas City Chiefs | Riko" tvg-logo="https://ssl.gstatic.com/onebox/media/sports/logos/optimized/Sc-eM0054yQ9Pv4_HmNe0Q_96x96.png" group-title="Gio Vang",28/12 04:25 | San Francisco 49ers vs Kansas City Chiefs | Riko
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1798396685_hd/1798396685_hd@720p.m3u8
+
+#EXTINF:-1 tvg-name="28/12 06:00 | Cleveland Cavaliers vs Washington Wizards | Vịt" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/d4d48671e1b8c3830897ac4f6604ea9a.png" group-title="Gio Vang",28/12 06:00 | Cleveland Cavaliers vs Washington Wizards | Vịt
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1798411682_hd/1798411682_hd@720p.m3u8
 
 #EXTINF:-1 tvg-name="28/12 06:00 | Miami Heat vs Charlotte Hornets | Điếc" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/43ebb4d6ad3ea5b68e9b1c969dff055b.png" group-title="Gio Vang",28/12 06:00 | Miami Heat vs Charlotte Hornets | Điếc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
@@ -303,6 +495,30 @@ https://pzhgifbkllliv.vcdn.cloud/1798378296_hd/1798378296_hd@720p.m3u8
 #EXTINF:-1 tvg-name="28/12 06:00 | Sacramento Kings vs Utah Jazz | Ben" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/b7096093642227c698108ad872603a76.png" group-title="Gio Vang",28/12 06:00 | Sacramento Kings vs Utah Jazz | Ben
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1798378252_hd/1798378252_hd@720p.m3u8
+
+#EXTINF:-1 tvg-name="28/12 07:00 | Detroit Pistons vs Portland Trail Blazers | Mickey" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/c4677b9a5c8823ad3070069d8741a809.png" group-title="Gio Vang",28/12 07:00 | Detroit Pistons vs Portland Trail Blazers | Mickey
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1798411926_hd/1798411926_hd@720p.m3u8
+
+#EXTINF:-1 tvg-name="28/12 07:00 | San Antonio Spurs vs Atlanta Hawks | Cầy" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/908efbb5ed053f61540cca47cc36e7ec.png" group-title="Gio Vang",28/12 07:00 | San Antonio Spurs vs Atlanta Hawks | Cầy
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1798411900_hd/1798411900_hd@720p.m3u8
+
+#EXTINF:-1 tvg-name="28/12 08:00 | Denver Nuggets vs Indiana Pacers | Nem" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/36f49ea85609f6b7b32d9fbcba105c2d.png" group-title="Gio Vang",28/12 08:00 | Denver Nuggets vs Indiana Pacers | Nem
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1798412069_hd/1798412069_hd@720p.m3u8
+
+#EXTINF:-1 tvg-name="28/12 08:30 | Golden State Warriors vs Minnesota Timberwolves | Ben" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/c7341a14964f12885ea2ae80b76cebe8.png" group-title="Gio Vang",28/12 08:30 | Golden State Warriors vs Minnesota Timberwolves | Ben
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1798412105_hd/1798412105_hd@720p.m3u8
+
+#EXTINF:-1 tvg-name="28/12 09:00 | Los Angeles Clippers vs Philadelphia 76ers | Vịt" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/d96dfd2dedd39877ed1f06ea31270a46.png" group-title="Gio Vang",28/12 09:00 | Los Angeles Clippers vs Philadelphia 76ers | Vịt
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1798412131_hd/1798412131_hd@720p.m3u8
+
+#EXTINF:-1 tvg-name="28/12 09:00 | Los Angeles Lakers vs Memphis Grizzlies | Điếc" tvg-logo="https://cdn.keobongvip.digital/images/basketball-teams/935e553f4435030c604a4948c1e4d243.png" group-title="Gio Vang",28/12 09:00 | Los Angeles Lakers vs Memphis Grizzlies | Điếc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://pzhgifbkllliv.vcdn.cloud/1798412155_hd/1798412155_hd@720p.m3u8
 
 #EXTINF:-1 tvg-name="28/12 15:00 | Sydney FC vs FC Macarthur | Tỵ" tvg-logo="https://images.keovip88.net/images/teams/sydney-fc.png" group-title="Gio Vang",28/12 15:00 | Sydney FC vs FC Macarthur | Tỵ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
@@ -512,81 +728,93 @@ https://pzhgifbkllliv.vcdn.cloud/1798385706_hd/1798385706_hd@720p.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 https://pzhgifbkllliv.vcdn.cloud/1797647082_hd/1797647082_hd@720p.m3u8
 
-#EXTINF:-1 tvg-id="s8-hqf2bw5xtfct-kaa-royal-belpro" tvg-name="28/12 00:30 | KAA Gent vs Royal Antwerp | NGƯỜI NHỆN" tvg-logo="https://s8tvkc.top/wp-json/s8-image/9b58d3ac-0100-4982-9f0e-8594a52552eb" group-title="S8TV",28/12 00:30 | KAA Gent vs Royal Antwerp | NGƯỜI NHỆN
+#EXTINF:-1 tvg-id="s8-3d0ephg9k28b-wsw-canbe-ausw" tvg-name="28/12 13:00 | Western Sydney Wanderers Women vs Canberra United Women | NGƯỜI BẠC" tvg-logo="https://s8tvkc.top/wp-json/s8-image/214f191b-776c-45f3-9d91-5fc0846e3e7e" group-title="S8TV",28/12 13:00 | Western Sydney Wanderers Women vs Canberra United Women | NGƯỜI BẠC
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://hls.lauthaitv.cc/live/kaa-royal-belpro/index.m3u8
+https://hls.lauthaitv.cc/live/wsw-canbe-ausw/index.m3u8
 
-#EXTINF:-1 tvg-id="s8-6qe2thet62n4-pyra-zama-egyprem" tvg-name="28/12 01:00 | Pyramids FC vs Zamalek SC | NGƯỜI THỎ" tvg-logo="https://s8tvkc.top/wp-json/s8-image/b9735499-0366-4cc2-a011-58f09f3cd838" group-title="S8TV",28/12 01:00 | Pyramids FC vs Zamalek SC | NGƯỜI THỎ
+#EXTINF:-1 tvg-id="s8-ncv3kdypmxpy-syd-maca-aleague" tvg-name="28/12 15:00 | Sydney FC vs Macarthur FC | NGƯỜI TRÂU" tvg-logo="https://s8tvkc.top/wp-json/s8-image/43cda94f-4931-48be-a7f6-1a13160fda49" group-title="S8TV",28/12 15:00 | Sydney FC vs Macarthur FC | NGƯỜI TRÂU
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://hls.lauthaitv.cc/live/pyra-zama-egyprem/index.m3u8
+https://hls.lauthaitv.cc/live/syd-maca-aleague/index.m3u8
 
-#EXTINF:-1 tvg-id="s8-ddmtfrbhbmga-samp-hellas-serieb" tvg-name="28/12 01:30 | Sampdoria vs Hellas Verona | NGƯỜI CÁO" tvg-logo="https://s8tvkc.top/wp-json/s8-image/ab3dc975-850a-4851-a6b0-208bf4ab4fc5" group-title="S8TV",28/12 01:30 | Sampdoria vs Hellas Verona | NGƯỜI CÁO
+#EXTINF:-1 tvg-id="s8-vqgq50xg59an-arema-persita-idnsup" tvg-name="28/12 15:30 | Arema FC vs Persita Tangerang | NGƯỜI THỎ" tvg-logo="https://s8tvkc.top/wp-json/s8-image/32f1ce73-f710-4d16-adf9-826f9d018f97" group-title="S8TV",28/12 15:30 | Arema FC vs Persita Tangerang | NGƯỜI THỎ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://hls.lauthaitv.cc/live/samp-hellas-serieb/index.m3u8
+https://hls.lauthaitv.cc/live/arema-persita-idnsup/index.m3u8
 
-#EXTINF:-1 tvg-id="s8-pvp5b504z4gs-cry-ars-prem" tvg-name="28/12 02:00 | Crystal Palace vs Arsenal | NGƯỜI KHỈ" tvg-logo="https://s8tvkc.top/wp-json/s8-image/db1111dc-5183-4114-883a-7cd4a5b2189c" group-title="S8TV",28/12 02:00 | Crystal Palace vs Arsenal | NGƯỜI KHỈ
+#EXTINF:-1 tvg-id="s8-03mv1r4famw6-borneo-madura-idnsup" tvg-name="28/12 19:00 | Borneo FC vs Madura United | NGƯỜI KHỈ" tvg-logo="https://s8tvkc.top/wp-json/s8-image/7e32ce13-840c-4eb2-9f81-5d6c989a8e1c" group-title="S8TV",28/12 19:00 | Borneo FC vs Madura United | NGƯỜI KHỈ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://hls.lauthaitv.cc/live/cry-ars-prem/index.m3u8
+https://hls.lauthaitv.cc/live/borneo-madura-idnsup/index.m3u8
 
-#EXTINF:-1 tvg-id="biaom-ovcqevz15t2ojyl8qtlux1st" tvg-name="28/12 00:30 | Gent vs Antwerp | HÀU NƯỚNG" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/gent-2402" group-title="Biaom TV",28/12 00:30 | Gent vs Antwerp | HÀU NƯỚNG
+#EXTINF:-1 tvg-id="s8-chmza62hrzj9-mokaw-abou-egyprem" tvg-name="28/12 22:00 | El Mokawloon El Arab vs Abou Qir Fertilizers SC | NGƯỜI NẶN" tvg-logo="https://s8tvkc.top/wp-json/s8-image/f8be0165-a7bf-455f-b674-ea89cb8805b8" group-title="S8TV",28/12 22:00 | El Mokawloon El Arab vs Abou Qir Fertilizers SC | NGƯỜI NẶN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://cdnhls.xbdbotv.live/live/MTk3MjU5NzU6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOm92Y3FldnoxNXQyb2p5bDhxdGx1eDFzdA/index.m3u8
+https://hls.lauthaitv.cc/live/mokaw-abou-egyprem/index.m3u8
 
-#EXTINF:-1 tvg-id="biaom-nquphgn841q82yn9ncpfiphc" tvg-name="28/12 01:30 | Sampdoria vs Hellas Verona | Vịt Nướng" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sampdoria-522" group-title="Biaom TV",28/12 01:30 | Sampdoria vs Hellas Verona | Vịt Nướng
+#EXTINF:-1 tvg-id="s8-1v3svrbw8mdg-ghar-karma-irq" tvg-name="28/12 23:00 | Al Gharraf vs Al Karma | NGƯỜI NHỆN" tvg-logo="https://s8tvkc.top/wp-json/s8-image/f30c2ddd-79c1-41d6-9d04-1dd09a7fb367" group-title="S8TV",28/12 23:00 | Al Gharraf vs Al Karma | NGƯỜI NHỆN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://cdnhls.xbdbotv.live/live/MTk3Njg3MzE6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOm5xdXBoZ244NDFxODJ5bjluY3BmaXBoYw/index.m3u8
+https://hls.lauthaitv.cc/live/ghar-karma-irq/index.m3u8
 
-#EXTINF:-1 tvg-id="biaom-ghes1oeqkonxzanpx8p7np1e" tvg-name="28/12 02:00 | Crystal Palace vs Arsenal | 333" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/crystal-palace-51" group-title="Biaom TV",28/12 02:00 | Crystal Palace vs Arsenal | 333
+#EXTINF:-1 tvg-id="s8-d1e01n6q7jrg-ahly-itti-egyprem" tvg-name="29/12 01:00 | Al Ahly FC vs Al Ittihad | NGƯỜI CÁO" tvg-logo="https://s8tvkc.top/wp-json/s8-image/79d9c0fb-a52a-4b8b-9e4b-f6aacfb06602" group-title="S8TV",29/12 01:00 | Al Ahly FC vs Al Ittihad | NGƯỜI CÁO
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://cdnhls.xbdbotv.live/live/MTk3MjIwNDE6bHEzbHRwejVpcXZwcnF4Ym42cmVlc3Q2OmdoZXMxb2Vxa29ueHphbnB4OHA3bnAxZQ/index.m3u8
+https://hls.lauthaitv.cc/live/ahly-itti-egyprem/index.m3u8
 
-#EXTINF:-1 tvg-id="biaom-n6hzott41a8yioacpqtibet7" tvg-name="28/12 02:00 | Crystal Palace vs Arsenal | SAPPORO" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/crystal-palace-51" group-title="Biaom TV",28/12 02:00 | Crystal Palace vs Arsenal | SAPPORO
+#EXTINF:-1 tvg-id="s8-vp5zmdc230dy-mari-braga-ligapor" tvg-name="29/12 01:00 | Maritimo vs Sporting Braga | NGƯỜI LỬNG" tvg-logo="https://s8tvkc.top/wp-json/s8-image/93d20b00-028b-4f58-981d-793a4f211494" group-title="S8TV",29/12 01:00 | Maritimo vs Sporting Braga | NGƯỜI LỬNG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://cdnhls.xbdbotv.live/live/MTk3MjIwNDE6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOm42aHpvdHQ0MWE4eWlvYWNwcXRpYmV0Nw/index.m3u8
+https://hls.lauthaitv.cc/live/mari-braga-ligapor/index.m3u8
 
-#EXTINF:-1 tvg-id="biaom-t0134raaqmswre2xp4lejfmm" tvg-name="28/12 02:00 | Crystal Palace vs Arsenal | TÔM CHIÊN" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/crystal-palace-51" group-title="Biaom TV",28/12 02:00 | Crystal Palace vs Arsenal | TÔM CHIÊN
+#EXTINF:-1 tvg-id="s8-gbe3a12ythvk-vicente-arouca-ligapor" tvg-name="29/12 01:45 | Gil Vicente vs FC Arouca | NGƯỜI CAT" tvg-logo="https://s8tvkc.top/wp-json/s8-image/dfb20690-0bb2-4d5d-a0a3-931d75bea9e3" group-title="S8TV",29/12 01:45 | Gil Vicente vs FC Arouca | NGƯỜI CAT
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://cdnhls.xbdbotv.live/live/MTk3MjIwNDE6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OnQwMTM0cmFhcW1zd3JlMnhwNGxlamZtbQ/index.m3u8
+https://hls.lauthaitv.cc/live/vicente-arouca-ligapor/index.m3u8
 
-#EXTINF:-1 tvg-name="28/12 00:30 | Egnatia vs Dinamo Tirana | Source 1" tvg-logo="https://img.cltvap.cc/football/team/caa1464dfa3740d8e7ba32959576cb66.png!w80" group-title="Cola TV",28/12 00:30 | Egnatia vs Dinamo Tirana | Source 1
+#EXTINF:-1 tvg-id="s8-q0xhdt1za1p6-porto-madeira-ligapor" tvg-name="29/12 03:45 | FC Porto vs Nacional da Madeira | NGƯỜI SÓI" tvg-logo="https://s8tvkc.top/wp-json/s8-image/43cd9b16-3e5b-4fc0-88c8-01e1a801e8cd" group-title="S8TV",29/12 03:45 | FC Porto vs Nacional da Madeira | NGƯỜI SÓI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://live05.wecile.app/live/18812304.m3u8
+https://hls.lauthaitv.cc/live/porto-madeira-ligapor/index.m3u8
 
-#EXTINF:-1 tvg-name="28/12 00:30 | KAA Gent vs Antwerp | Source 1" tvg-logo="https://img.cltvap.cc/football/team/59e9be1ed056bdc0025f6064316485fe.png!w80" group-title="Cola TV",28/12 00:30 | KAA Gent vs Antwerp | Source 1
+#EXTINF:-1 tvg-id="biaom-ypiqvkltd3y1lqz2n10z8dsc" tvg-name="28/12 15:00 | Sydney vs Macarthur | HÀU NƯỚNG" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sydney-253" group-title="Biaom TV",28/12 15:00 | Sydney vs Macarthur | HÀU NƯỚNG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://live05.wecile.app/live/88508431.m3u8
+https://cdnhls.xbdbotv.live/live/MTk3NTg3NzM6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnlwaXF2a2x0ZDN5MWxxejJuMTB6OGRzYw/index.m3u8
 
-#EXTINF:-1 tvg-name="28/12 01:00 | Felgueiras vs CLB Academica Coimbra | Source 1" tvg-logo="https://img.cltvap.cc/football/team/503629cb50e65ea10e315fbf852fc9c5.png!w80" group-title="Cola TV",28/12 01:00 | Felgueiras vs CLB Academica Coimbra | Source 1
+#EXTINF:-1 tvg-id="biaom-q4m02no5226lw7lbkka61sno" tvg-name="28/12 15:00 | Sydney vs Macarthur | Lẩu Ếch" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sydney-253" group-title="Biaom TV",28/12 15:00 | Sydney vs Macarthur | Lẩu Ếch
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://live05.wecile.app/live/99121525.m3u8
+https://cdnhls.xbdbotv.live/live/MTk3NTg3NzM6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnE0bTAybm81MjI2bHc3bGJra2E2MXNubw/index.m3u8
 
-#EXTINF:-1 tvg-name="28/12 01:00 | Pyramids vs Zamalek | Source 1" tvg-logo="https://img.cltvap.cc/football/team/0c750c05518db78eeabc97fb11574fed.png!w80" group-title="Cola TV",28/12 01:00 | Pyramids vs Zamalek | Source 1
+#EXTINF:-1 tvg-id="biaom-w38vvpfgel0onxu6z5zqyvt7" tvg-name="28/12 15:00 | Sydney vs Macarthur | Vịt Nướng" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/sydney-253" group-title="Biaom TV",28/12 15:00 | Sydney vs Macarthur | Vịt Nướng
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://live05.wecile.app/live/16226575.m3u8
+https://cdnhls.xbdbotv.live/live/MTk3NTg3NzM6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnczOHZ2cGZnZWwwb254dTZ6NXpxeXZ0Nw/index.m3u8
 
-#EXTINF:-1 tvg-name="28/12 01:15 | Mechelen vs Zulte Waregem | Source 1" tvg-logo="https://img.cltvap.cc/football/team/709f693365f30926be88929adfeae9f9.png!w80" group-title="Cola TV",28/12 01:15 | Mechelen vs Zulte Waregem | Source 1
+#EXTINF:-1 tvg-id="biaom-bm2iz7k62l2clbgf7zxm8ou8" tvg-name="28/12 15:30 | Arema vs Persita | ASAHI" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/arema-12306" group-title="Biaom TV",28/12 15:30 | Arema vs Persita | ASAHI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://live05.wecile.app/live/97885009.m3u8
+https://cdnhls.xbdbotv.live/live/MTk4MTM2MzM6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OmJtMml6N2s2MmwyY2xiZ2Y3enhtOG91OA/index.m3u8
 
-#EXTINF:-1 tvg-name="28/12 01:30 | U.C. Sampdoria vs Hellas Verona F.C. | Source 1" tvg-logo="https://img.cltvap.cc/football/team/50f7236acb882158a34df0e39900acc2.png!w80" group-title="Cola TV",28/12 01:30 | U.C. Sampdoria vs Hellas Verona F.C. | Source 1
+#EXTINF:-1 tvg-id="biaom-u5hf0c1xffcnt7nu0h4ahn33" tvg-name="28/12 15:30 | Arema vs Persita | NEM NƯỚNG" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/arema-12306" group-title="Biaom TV",28/12 15:30 | Arema vs Persita | NEM NƯỚNG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://live05.wecile.app/live/14707124.m3u8
+https://cdnhls.xbdbotv.live/live/MTk4MTM2MzM6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnU1aGYwYzF4ZmZjbnQ3bnUwaDRhaG4zMw/index.m3u8
 
-#EXTINF:-1 tvg-name="28/12 02:00 | Crystal Palace vs Arsenal | Source 1" tvg-logo="https://img.cltvap.cc/football/team/42396d18444156e640c37476c2b41b93.png!w80" group-title="Cola TV",28/12 02:00 | Crystal Palace vs Arsenal | Source 1
+#EXTINF:-1 tvg-id="biaom-yrb5y68scwyt4rlifapa5shr" tvg-name="28/12 19:00 | Borneo vs Madura United | TIGER" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/borneo-3157" group-title="Biaom TV",28/12 19:00 | Borneo vs Madura United | TIGER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://live05.wecile.app/live/33982309.m3u8
+https://cdnhls.xbdbotv.live/live/MTk4MTM2MzI6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OnlyYjV5NjhzY3d5dDRybGlmYXBhNXNocg/index.m3u8
 
-#EXTINF:-1 tvg-name="28/12 02:00 | Crystal Palace vs Arsenal | Source 2" tvg-logo="https://img.cltvap.cc/football/team/42396d18444156e640c37476c2b41b93.png!w80" group-title="Cola TV",28/12 02:00 | Crystal Palace vs Arsenal | Source 2
+#EXTINF:-1 tvg-id="biaom-qeygfzjnm0g17ywbsw72s2q6" tvg-name="29/12 01:00 | Marítimo vs Sporting Braga | NEM NƯỚNG" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/maritimo-5931" group-title="Biaom TV",29/12 01:00 | Marítimo vs Sporting Braga | NEM NƯỚNG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://live05.wecile.app/live/07428422.m3u8
+https://cdnhls.xbdbotv.live/live/MTk3MzY3MTk6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OnFleWdmempubTBnMTd5d2JzdzcyczJxNg/index.m3u8
+
+#EXTINF:-1 tvg-id="biaom-ob0qdflvbshscq1dv8cgw1jl" tvg-name="29/12 01:45 | Gil Vicente vs Arouca | HÀU NƯỚNG" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/gil-vicente-364" group-title="Biaom TV",29/12 01:45 | Gil Vicente vs Arouca | HÀU NƯỚNG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://cdnhls.xbdbotv.live/live/MTk3MzY3MjA6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOm9iMHFkZmx2YnNoc2NxMWR2OGNndzFqbA/index.m3u8
+
+#EXTINF:-1 tvg-id="biaom-fcbv4rj29b5cydgxukxvdsld" tvg-name="29/12 03:45 | Porto vs Nacional | Lẩu Ếch" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/porto-652" group-title="Biaom TV",29/12 03:45 | Porto vs Nacional | Lẩu Ếch
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://cdnhls.xbdbotv.live/live/MTk3MzY3MTc6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmZjYnY0cmoyOWI1Y3lkZ3h1a3h2ZHNsZA/index.m3u8
+
+#EXTINF:-1 tvg-id="biaom-dbtzl54sko1tmeea61zfccov" tvg-name="29/12 03:45 | Porto vs Nacional | NEM NƯỚNG" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/porto-652" group-title="Biaom TV",29/12 03:45 | Porto vs Nacional | NEM NƯỚNG
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://cdnhls.xbdbotv.live/live/MTk3MzY3MTc6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OmRidHpsNTRza28xdG1lZWE2MXpmY2Nvdg/index.m3u8
+
+#EXTINF:-1 tvg-id="biaom-z11anlvcgguul45a4ebcenzw" tvg-name="29/12 03:45 | Porto vs Nacional | Vịt Nướng" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/porto-652" group-title="Biaom TV",29/12 03:45 | Porto vs Nacional | Vịt Nướng
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://cdnhls.xbdbotv.live/live/MTk3MzY3MTc6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnoxMWFubHZjZ2d1dWw0NWE0ZWJjZW56dw/index.m3u8
 
 #EXTINF:-1 tvg-name="28/12 03:30 | Houston Rockets vs Oklahoma City Thunder | Source 1" tvg-logo="https://img.cltvap.cc/basketball/team/bcfe797437f18526ff4e62177021f638.png!w80" group-title="Cola TV",28/12 03:30 | Houston Rockets vs Oklahoma City Thunder | Source 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 https://live05.wecile.app/live/87379114.m3u8
-
-#EXTINF:-1 tvg-name="28/12 03:30 | SC Farense vs Portimonense | Source 1" tvg-logo="https://img.cltvap.cc/football/team/98c2ee8cb3277cf417eeab8c4ee0b936.png!w80" group-title="Cola TV",28/12 03:30 | SC Farense vs Portimonense | Source 1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
-https://live05.wecile.app/live/99121525.m3u8
 
 #EXTINF:-1 tvg-name="28/12 06:00 | Cleveland Cavaliers vs Washington Wizards | Source 1" tvg-logo="https://img.cltvap.cc/basketball/team/57c938e35ceb2ee92562a09c4165fb47.png!w80" group-title="Cola TV",28/12 06:00 | Cleveland Cavaliers vs Washington Wizards | Source 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
@@ -696,150 +924,94 @@ https://live05.wecile.app/live/79665343.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
 https://live05.wecile.app/live/16226575.m3u8
 
-#EXTINF:-1 tvg-name="28/12 00:00 | Egnatia vs Fc Dinamo City | OLER | FULL HD" tvg-logo="https://imgts.sportpulseapiz.com/football/team/2y8m4zh37p5ql07/image/small" group-title="Xoilac",28/12 00:00 | Egnatia vs Fc Dinamo City | OLER | FULL HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2.vortexstreamnodecdn.com/livecdn/channel-28.flv?auth_key=3000001798397809-0-0-33e50351a13d961b57034528afccb1b5
-
-#EXTINF:-1 tvg-name="28/12 00:30 | Kaa Gent vs Royal Antwerp | ZANE | FULL HD" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l965mkyh99yr1ge/image/small" group-title="Xoilac",28/12 00:30 | Kaa Gent vs Royal Antwerp | ZANE | FULL HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2.vortexstreamnodecdn.com/livecdn/channel-22.flv?auth_key=3000001798397809-0-0-473593d281bd2b93f7041a1824fdde3b
-
-#EXTINF:-1 tvg-name="28/12 01:00 | Pyramids Fc vs Zamalek | BRADY | FULL HD" tvg-logo="https://imgts.sportpulseapiz.com/football/team/dn1m1gh4wgymoep/image/small" group-title="Xoilac",28/12 01:00 | Pyramids Fc vs Zamalek | BRADY | FULL HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2.vortexstreamnodecdn.com/livecdn/channel-15.flv?auth_key=3000001798397809-0-0-0f7f5f1ad8efb91628d39d92ca7b6898
-
-#EXTINF:-1 tvg-name="28/12 01:00 | Wydad Ac vs Hassania Agadir | XMEN | FULL HD" tvg-logo="https://imgts.sportpulseapiz.com/football/team/23xmvkh3v94qg8n/image/small" group-title="Xoilac",28/12 01:00 | Wydad Ac vs Hassania Agadir | XMEN | FULL HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2.vortexstreamnodecdn.com/livecdn/channel-13.flv?auth_key=3000001798397809-0-0-e00bac772ca70c586aae50e5ad4a845a
-
-#EXTINF:-1 tvg-name="28/12 01:00 | Wydad Temara vs Ir Tanger | BEE | FULL HD" tvg-logo="https://imgts.sportpulseapiz.com/football/team/2y8m4zhjgknql07/image/small" group-title="Xoilac",28/12 01:00 | Wydad Temara vs Ir Tanger | BEE | FULL HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2.vortexstreamnodecdn.com/livecdn/channel-8.flv?auth_key=3000001798397809-0-0-63733fc9d799ebbc28f5e124f6aedebd
-
-#EXTINF:-1 tvg-name="28/12 01:15 | Kv Mechelen vs Zulte Waregem | TONI | FULL HD" tvg-logo="https://imgts.sportpulseapiz.com/football/team/8y39mp1hly0mojx/image/small" group-title="Xoilac",28/12 01:15 | Kv Mechelen vs Zulte Waregem | TONI | FULL HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2.vortexstreamnodecdn.com/livecdn/channel-9.flv?auth_key=3000001798397810-0-0-7818562076c1d5417627479a40bef51b
-
-#EXTINF:-1 tvg-name="28/12 01:30 | Sampdoria vs Hellas Verona | TOM | FULL HD" tvg-logo="https://imgts.sportpulseapiz.com/football/team/56ypq3nhdj6md7o/image/small" group-title="Xoilac",28/12 01:30 | Sampdoria vs Hellas Verona | TOM | FULL HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2.vortexstreamnodecdn.com/livecdn/channel-4.flv?auth_key=3000001798397810-0-0-015827cee82fb1d191660c0762a35ddc
-
-#EXTINF:-1 tvg-name="28/12 02:00 | Crystal Palace vs Arsenal | ASTRA | FULL HD" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehzkpr510/image/small" group-title="Xoilac",28/12 02:00 | Crystal Palace vs Arsenal | ASTRA | FULL HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2.vortexstreamnodecdn.com/livecdn/channel-11.flv?auth_key=3000001798397810-0-0-6b503de3b77ffff0757fe20c16c79131
-
-#EXTINF:-1 tvg-name="28/12 02:00 | Crystal Palace vs Arsenal | FABIO | FULL HD" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehzkpr510/image/small" group-title="Xoilac",28/12 02:00 | Crystal Palace vs Arsenal | FABIO | FULL HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live1.zelvarmediatransit.com/live/channel2.flv?wsSecret=5b10f7d2a62e86f4e192f337d01bca3d&wsABSTime=1798441010
-
-#EXTINF:-1 tvg-name="28/12 02:00 | Crystal Palace vs Arsenal | ROY | FULL HD" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vl7oqdehzkpr510/image/small" group-title="Xoilac",28/12 02:00 | Crystal Palace vs Arsenal | ROY | FULL HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798397810-0-0-aa9b58864d607b521751617303c6bf6b
-
-#EXTINF:-1 tvg-name="28/12 03:00 | Difaa El Jadida vs Rs Berkane | SILVA | FULL HD" tvg-logo="https://imgts.sportpulseapiz.com/football/team/jw2r09hl4w2rz84/image/small" group-title="Xoilac",28/12 03:00 | Difaa El Jadida vs Rs Berkane | SILVA | FULL HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2.vortexstreamnodecdn.com/livecdn/channel-20.flv?auth_key=3000001798397810-0-0-d87620e56071cb05c9b9a28f96190700
-
-#EXTINF:-1 tvg-name="28/12 03:30 | Sc Farense vs Portimonense Sc | LOGAN | FULL HD" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l5ergphox36r8k0/image/small" group-title="Xoilac",28/12 03:30 | Sc Farense vs Portimonense Sc | LOGAN | FULL HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2.vortexstreamnodecdn.com/livecdn/channel-23.flv?auth_key=3000001798397811-0-0-6262618b5ee95ec9914a29034acd3bf0
+#EXTINF:-1 tvg-name="29/12 03:45 | Porto vs CLB Nacional | Source 1" tvg-logo="https://img.cltvap.cc/football/team/83aa826e3c45d5047a8c917fb0b41a5e.png!w80" group-title="Cola TV",29/12 03:45 | Porto vs CLB Nacional | Source 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://live05.wecile.app/live/87547578.m3u8
 
 #EXTINF:-1 tvg-name="28/12 05:00 | Point Fortin Fc vs Eagles Cunupia Fc | OLER | FULL HD" tvg-logo="https://imgts.sportpulseapiz.com/football/team/23xmvkhoj41qg8n/image/small" group-title="Xoilac",28/12 05:00 | Point Fortin Fc vs Eagles Cunupia Fc | OLER | FULL HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2.vortexstreamnodecdn.com/livecdn/channel-28.flv?auth_key=3000001798397809-0-0-33e50351a13d961b57034528afccb1b5
+https://live2.vortexstreamnodecdn.com/livecdn/channel-28.flv?auth_key=3000001798412258-0-0-f74bad1aa7c445a7091b8af6da17524b
 
 #EXTINF:-1 tvg-name="28/12 07:00 | National Defense vs Trinidad Tobago | POLO | FULL HD" tvg-logo="https://imgts.sportpulseapiz.com/football/team/4jwq2ghkj0vm0ve/image/small" group-title="Xoilac",28/12 07:00 | National Defense vs Trinidad Tobago | POLO | FULL HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2.vortexstreamnodecdn.com/livecdn/channel-10.flv?auth_key=3000001798397812-0-0-23ec817aadf512ac34eec70168932c1c
+https://live2.vortexstreamnodecdn.com/livecdn/channel-10.flv?auth_key=3000001798412258-0-0-f9f9c91843c35ce56626170f5af7308f
 
 #EXTINF:-1 tvg-name="28/12 13:00 | Nu Ws Wanderers vs Nu Canberra United | MAX | FULL HD" tvg-logo="https://imgts.sportpulseapiz.com/football/team/y0or5jh4l2jqwzv/image/small" group-title="Xoilac",28/12 13:00 | Nu Ws Wanderers vs Nu Canberra United | MAX | FULL HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2.vortexstreamnodecdn.com/livecdn/channel-6.flv?auth_key=3000001798397812-0-0-eb129027fd0f708701c18b52b3b5d51b
+https://live2.vortexstreamnodecdn.com/livecdn/channel-6.flv?auth_key=3000001798412258-0-0-9d49202f4bcf601627d22dc14d27b201
 
 #EXTINF:-1 tvg-name="28/12 13:30 | Khanh Hoa U19 vs Dak Lak U19 | BEE | FULL HD" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vjxm8ghpvlpr6od/image/small" group-title="Xoilac",28/12 13:30 | Khanh Hoa U19 vs Dak Lak U19 | BEE | FULL HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2.vortexstreamnodecdn.com/livecdn/channel-8.flv?auth_key=3000001798397809-0-0-63733fc9d799ebbc28f5e124f6aedebd
+https://live2.vortexstreamnodecdn.com/livecdn/channel-8.flv?auth_key=3000001798412259-0-0-f5b729567057d76978b9ad418cc4eb89
 
 #EXTINF:-1 tvg-name="28/12 15:00 | Sydney Fc vs Macarthur Fc | ROY | FULL HD" tvg-logo="https://imgts.sportpulseapiz.com/football/team/gpxwrxlh650ryk0/image/small" group-title="Xoilac",28/12 15:00 | Sydney Fc vs Macarthur Fc | ROY | FULL HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798397810-0-0-aa9b58864d607b521751617303c6bf6b
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798412259-0-0-c16562cb31bd6fe4fb2bdf46399a4cf0
 
 #EXTINF:-1 tvg-name="28/12 15:30 | Arema Fc vs Persita | KEN | FULL HD" tvg-logo="https://imgts.sportpulseapiz.com/football/team/jw2r09hlp2lrz84/image/small" group-title="Xoilac",28/12 15:30 | Arema Fc vs Persita | KEN | FULL HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2.vortexstreamnodecdn.com/livecdn/channel-18.flv?auth_key=3000001798397812-0-0-8407aaaf2f82efe2a3f87d05d4150943
+https://live2.vortexstreamnodecdn.com/livecdn/channel-18.flv?auth_key=3000001798412259-0-0-acde76d208481904faf66f2ea213912e
 
 #EXTINF:-1 tvg-name="28/12 17:00 | Cong An Ha Noi U19 vs Thanh Hoa U19 | XMEN | FULL HD" tvg-logo="https://imgts.sportpulseapiz.com/football/team/dn1m1gh87k3moep/image/small" group-title="Xoilac",28/12 17:00 | Cong An Ha Noi U19 vs Thanh Hoa U19 | XMEN | FULL HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2.vortexstreamnodecdn.com/livecdn/channel-13.flv?auth_key=3000001798397809-0-0-e00bac772ca70c586aae50e5ad4a845a
+https://live2.vortexstreamnodecdn.com/livecdn/channel-13.flv?auth_key=3000001798412259-0-0-cea2386d07a9a95e7be4e1428ef5553b
 
 #EXTINF:-1 tvg-name="28/12 19:00 | Borneo Fc Samarinda vs Madura United | RIO | FULL HD" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vjxm8ghg2jlr6od/image/small" group-title="Xoilac",28/12 19:00 | Borneo Fc Samarinda vs Madura United | RIO | FULL HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2.vortexstreamnodecdn.com/livecdn/channel-16.flv?auth_key=3000001798397814-0-0-0d5ce9a22530715cd5db9284a220703f
+https://live2.vortexstreamnodecdn.com/livecdn/channel-16.flv?auth_key=3000001798412259-0-0-47047f1e2c13e4ee90c722a541ee5bef
 
 #EXTINF:-1 tvg-name="28/12 19:30 | Al Jandal vs Al Ula Fc | RAVEN | FULL HD" tvg-logo="https://imgts.sportpulseapiz.com/football/team/1l4rjnh638em7vx/image/small" group-title="Xoilac",28/12 19:30 | Al Jandal vs Al Ula Fc | RAVEN | FULL HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2.vortexstreamnodecdn.com/livecdn/channel-21.flv?auth_key=3000001798397816-0-0-3f4703b3a9c114633e52a148450640d3
+https://live2.vortexstreamnodecdn.com/livecdn/channel-21.flv?auth_key=3000001798412260-0-0-9498d10b4906a37f1527a0db814171a8
 
 #EXTINF:-1 tvg-name="28/12 19:30 | Al Tai vs Al Jeel | MIKE | FULL HD" tvg-logo="https://imgts.sportpulseapiz.com/football/team/l5ergphowpdr8k0/image/small" group-title="Xoilac",28/12 19:30 | Al Tai vs Al Jeel | MIKE | FULL HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2.vortexstreamnodecdn.com/livecdn/channel-3.flv?auth_key=3000001798397815-0-0-a637dcc684868e4d3035b74e77178482
+https://live2.vortexstreamnodecdn.com/livecdn/channel-3.flv?auth_key=3000001798412259-0-0-f3fc58b8935b30667f6b124b40571712
 
 #EXTINF:-1 tvg-name="28/12 20:00 | Al Arabi Sports Club vs Lusail Sports Club | ZANE | FULL HD" tvg-logo="https://imgts.sportpulseapiz.com/football/team/1l4rjnh6e1vm7vx/image/small" group-title="Xoilac",28/12 20:00 | Al Arabi Sports Club vs Lusail Sports Club | ZANE | FULL HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2.vortexstreamnodecdn.com/livecdn/channel-22.flv?auth_key=3000001798397809-0-0-473593d281bd2b93f7041a1824fdde3b
+https://live2.vortexstreamnodecdn.com/livecdn/channel-22.flv?auth_key=3000001798412260-0-0-6fa7f2b325928b74181ad0665f7b1522
 
 #EXTINF:-1 tvg-name="28/12 21:00 | Fanja Sc vs Samail | JEAN | FULL HD" tvg-logo="https://imgts.sportpulseapiz.com/football/team/jw2r09hlp51rz84/image/small" group-title="Xoilac",28/12 21:00 | Fanja Sc vs Samail | JEAN | FULL HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2.vortexstreamnodecdn.com/livecdn/channel-7.flv?auth_key=3000001798397816-0-0-36af1aa6aee14549c0d66a913b971773
+https://live2.vortexstreamnodecdn.com/livecdn/channel-7.flv?auth_key=3000001798412260-0-0-d0155c4350f4c80461def47ad5834af5
 
 #EXTINF:-1 tvg-name="28/12 21:50 | Al Anwar Club vs Al Raed Sfc | HIRO | FULL HD" tvg-logo="https://imgts.sportpulseapiz.com/football/team/23xmvkhde3eqg8n/image/small" group-title="Xoilac",28/12 21:50 | Al Anwar Club vs Al Raed Sfc | HIRO | FULL HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2.vortexstreamnodecdn.com/livecdn/channel-14.flv?auth_key=3000001798397817-0-0-61b65b26ddae7e1e89ff257031249399
+https://live2.vortexstreamnodecdn.com/livecdn/channel-14.flv?auth_key=3000001798412260-0-0-72e0009d845e066bf851ff221b941a93
 
 #EXTINF:-1 tvg-name="28/12 22:00 | Arab Contractors vs Abou Qir Fertilizers Sc | FILIP | FULL HD" tvg-logo="https://imgts.sportpulseapiz.com/football/team/vjxm8gh44zor6od/image/small" group-title="Xoilac",28/12 22:00 | Arab Contractors vs Abou Qir Fertilizers Sc | FILIP | FULL HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2.vortexstreamnodecdn.com/livecdn/channel-19.flv?auth_key=3000001798397819-0-0-b9d75f0bd87582e3a638a55569c7d854
+https://live2.vortexstreamnodecdn.com/livecdn/channel-19.flv?auth_key=3000001798412260-0-0-40b9a7c81e6cf9050b2bebc8e3c42a0c
 
 #EXTINF:-1 tvg-name="28/12 22:00 | El Gounah vs Ghazl El Mahallah | FABIO | FULL HD" tvg-logo="https://imgts.sportpulseapiz.com/football/team/y0or5jhl59lqwzv/image/small" group-title="Xoilac",28/12 22:00 | El Gounah vs Ghazl El Mahallah | FABIO | FULL HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2.vortexstreamnodecdn.com/livecdn/channel-2.flv?auth_key=3000001798397818-0-0-1312df23f586eb544f3e802f5ef0361b
+https://live2.vortexstreamnodecdn.com/livecdn/channel-2.flv?auth_key=3000001798412260-0-0-6482509e862a8e4460e7302115d3ed86
 
 #EXTINF:-1 tvg-name="28/12 22:30 | Al Kharaitiyat vs Al Bidda Sc | SILVA | FULL HD" tvg-logo="https://imgts.sportpulseapiz.com/football/team/1l4rjnh6p54m7vx/image/small" group-title="Xoilac",28/12 22:30 | Al Kharaitiyat vs Al Bidda Sc | SILVA | FULL HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2.vortexstreamnodecdn.com/livecdn/channel-20.flv?auth_key=3000001798397810-0-0-d87620e56071cb05c9b9a28f96190700
+https://live2.vortexstreamnodecdn.com/livecdn/channel-20.flv?auth_key=3000001798412260-0-0-e720b3554c124d2bbd490f9b7308244e
 
 #EXTINF:-1 tvg-name="28/12 22:30 | Al Shahaniya Sports Club vs Al Mesaimeer Club | LOGAN | FULL HD" tvg-logo="https://imgts.sportpulseapiz.com/football/team/y39mp1h3260mojx/image/small" group-title="Xoilac",28/12 22:30 | Al Shahaniya Sports Club vs Al Mesaimeer Club | LOGAN | FULL HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
-https://live2.vortexstreamnodecdn.com/livecdn/channel-23.flv?auth_key=3000001798397811-0-0-6262618b5ee95ec9914a29034acd3bf0
+https://live2.vortexstreamnodecdn.com/livecdn/channel-23.flv?auth_key=3000001798412261-0-0-766fecd37e884d19f8e94cc23e96da79
 
 #EXTINF:-1 tvg-id="cctv-1557529-chuoikem-fhd" tvg-name="28/12 02:00 | Crystal Palace vs Arsenal | Chuối Kem | FHD" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125550_3a5b60eb.png" group-title="Chuối Chiên TV",28/12 02:00 | Crystal Palace vs Arsenal | Chuối Kem | FHD
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
